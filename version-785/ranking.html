@@ -1,0 +1,3064 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="高热度口碑影视排行榜，精选高清热门内容。">
+    <meta name="keywords" content="国产电影大全视频免费在线观看—高清大片合集与推荐 口碑国产好剧,国产,视频,免费,在线观看,高清,影视大全,排行榜,热门影视">
+    <meta name="robots" content="index,follow">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>排行榜-高清剧集大全</title>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="./index.html" aria-label="高清剧集大全">
+                <span class="brand-mark">影</span>
+                <span class="brand-name">高清剧集大全</span>
+            </a>
+            <nav class="desktop-nav" aria-label="主导航">
+                <a class="nav-link" href="./index.html">首页</a>
+                <a class="nav-link" href="./all.html">全部影片</a>
+                <a class="nav-link" href="./categories.html">分类</a>
+                <a class="nav-link active" href="./ranking.html">排行榜</a>
+            </nav>
+            <button class="menu-toggle" type="button" aria-label="展开导航" data-menu-toggle>
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <nav class="mobile-nav" data-mobile-nav aria-label="移动导航">
+            <a class="mobile-link" href="./index.html">首页</a>
+            <a class="mobile-link" href="./all.html">全部影片</a>
+            <a class="mobile-link" href="./categories.html">分类</a>
+            <a class="mobile-link active" href="./ranking.html">排行榜</a>
+        </nav>
+    </header>
+    <main>
+        <section class="page-hero ranking-hero">
+            <div class="page-hero-inner">
+                <span class="eyebrow">热度榜单</span>
+                <h1>排行榜</h1>
+                <p>综合题材热度、年份关注度与内容表现，呈现值得优先观看的热门片单。</p>
+            </div>
+        </section>
+        <section class="content-section">
+        <div class="filter-panel" data-filter-scope>
+            <label class="search-box">
+                <span>搜索</span>
+                <input type="search" placeholder="输入片名、地区、类型或标签" data-search-input>
+            </label>
+            <label>
+                <span>类型</span>
+                <select data-filter-select="type">
+                    <option value="">全部</option>
+                    <option value="Movie">Movie</option>
+                    <option value="TV Series">TV Series</option>
+                    <option value="TV 剧集">TV 剧集</option>
+                    <option value="TV剧集">TV剧集</option>
+                    <option value="传记片">传记片</option>
+                    <option value="剧情/公路">剧情/公路</option>
+                    <option value="剧集">剧集</option>
+                    <option value="剧集/动漫">剧集/动漫</option>
+                    <option value="剧集/动画">剧集/动画</option>
+                    <option value="剧集/单元喜剧">剧集/单元喜剧</option>
+                    <option value="剧集/单集">剧集/单集</option>
+                    <option value="剧集/特别篇">剧集/特别篇</option>
+                    <option value="剧集/第一季">剧集/第一季</option>
+                    <option value="剧集/纪录片">剧集/纪录片</option>
+                    <option value="动态漫画">动态漫画</option>
+                    <option value="动漫">动漫</option>
+                    <option value="动画">动画</option>
+                    <option value="动画/剧集">动画/剧集</option>
+                    <option value="动画/季播">动画/季播</option>
+                    <option value="动画/电影">动画/电影</option>
+                    <option value="动画剧集">动画剧集</option>
+                    <option value="动画电影">动画电影</option>
+                    <option value="动画短片">动画短片</option>
+                    <option value="电影">电影</option>
+                    <option value="电影(动画)">电影(动画)</option>
+                    <option value="电影(脱口秀特辑)">电影(脱口秀特辑)</option>
+                    <option value="电影/动画">电影/动画</option>
+                    <option value="电影/电视电影">电影/电视电影</option>
+                    <option value="电视剧">电视剧</option>
+                    <option value="电视剧 (16集)">电视剧 (16集)</option>
+                    <option value="电视剧(短剧)">电视剧(短剧)</option>
+                    <option value="电视剧/电影">电视剧/电影</option>
+                    <option value="短片">短片</option>
+                    <option value="纪录片">纪录片</option>
+                    <option value="纪录片/电影">纪录片/电影</option>
+                    <option value="纪录片剧集">纪录片剧集</option>
+                    <option value="纪录电影">纪录电影</option>
+                    <option value="综艺">综艺</option>
+                    <option value="综艺/电影">综艺/电影</option>
+                    <option value="综艺/真人秀">综艺/真人秀</option>
+                    <option value="综艺/纪录片">综艺/纪录片</option>
+                    <option value="网剧">网剧</option>
+                    <option value="网络剧">网络剧</option>
+                    <option value="网络剧/短剧">网络剧/短剧</option>
+                    <option value="网络电影">网络电影</option>
+                    <option value="音乐剧电影">音乐剧电影</option>
+                </select>
+            </label>
+            <label>
+                <span>地区</span>
+                <select data-filter-select="region">
+                    <option value="">全部</option>
+                    <option value="中东/美国合拍">中东/美国合拍</option>
+                    <option value="中国">中国</option>
+                    <option value="中国内地">中国内地</option>
+                    <option value="中国台湾">中国台湾</option>
+                    <option value="中国台湾/美国">中国台湾/美国</option>
+                    <option value="中国大陆">中国大陆</option>
+                    <option value="中国大陆 (配音)">中国大陆 (配音)</option>
+                    <option value="中国大陆,中国台湾">中国大陆,中国台湾</option>
+                    <option value="中国大陆/德国">中国大陆/德国</option>
+                    <option value="中国大陆/挪威">中国大陆/挪威</option>
+                    <option value="中国大陆/美国">中国大陆/美国</option>
+                    <option value="中国大陆/蒙古">中国大陆/蒙古</option>
+                    <option value="中国大陆/香港">中国大陆/香港</option>
+                    <option value="中国澳门/中国大陆">中国澳门/中国大陆</option>
+                    <option value="中国香港">中国香港</option>
+                    <option value="中国香港/中国大陆">中国香港/中国大陆</option>
+                    <option value="中国香港/法国">中国香港/法国</option>
+                    <option value="中国香港/泰国">中国香港/泰国</option>
+                    <option value="丹麦">丹麦</option>
+                    <option value="乌克兰/波兰">乌克兰/波兰</option>
+                    <option value="以色列">以色列</option>
+                    <option value="以色列/波兰">以色列/波兰</option>
+                    <option value="以色列/美国">以色列/美国</option>
+                    <option value="伊朗">伊朗</option>
+                    <option value="俄罗斯">俄罗斯</option>
+                    <option value="俄罗斯/中国">俄罗斯/中国</option>
+                    <option value="冰岛">冰岛</option>
+                    <option value="加拿大">加拿大</option>
+                    <option value="加拿大,美国">加拿大,美国</option>
+                    <option value="加拿大/爱尔兰">加拿大/爱尔兰</option>
+                    <option value="加拿大/美国">加拿大/美国</option>
+                    <option value="匈牙利/德国">匈牙利/德国</option>
+                    <option value="南非">南非</option>
+                    <option value="印尼">印尼</option>
+                    <option value="印度">印度</option>
+                    <option value="印度尼西亚">印度尼西亚</option>
+                    <option value="印度尼西亚/美国">印度尼西亚/美国</option>
+                    <option value="危地马拉">危地马拉</option>
+                    <option value="古巴,西班牙">古巴,西班牙</option>
+                    <option value="台湾">台湾</option>
+                    <option value="哈萨克斯坦">哈萨克斯坦</option>
+                    <option value="土耳其">土耳其</option>
+                    <option value="埃及">埃及</option>
+                    <option value="埃及/加拿大">埃及/加拿大</option>
+                    <option value="墨西哥">墨西哥</option>
+                    <option value="墨西哥/美国">墨西哥/美国</option>
+                    <option value="奥地利">奥地利</option>
+                    <option value="尼日利亚">尼日利亚</option>
+                    <option value="尼日利亚/美国">尼日利亚/美国</option>
+                    <option value="巴西">巴西</option>
+                    <option value="巴西/葡萄牙">巴西/葡萄牙</option>
+                    <option value="希腊">希腊</option>
+                    <option value="希腊/法国">希腊/法国</option>
+                    <option value="德国">德国</option>
+                    <option value="德国/奥地利">德国/奥地利</option>
+                    <option value="德国/法国">德国/法国</option>
+                    <option value="意大利">意大利</option>
+                    <option value="意大利/法国">意大利/法国</option>
+                    <option value="意大利/英国">意大利/英国</option>
+                    <option value="挪威">挪威</option>
+                    <option value="新加坡">新加坡</option>
+                    <option value="新西兰">新西兰</option>
+                    <option value="日本">日本</option>
+                    <option value="日本/中国大陆">日本/中国大陆</option>
+                    <option value="日本/中国香港">日本/中国香港</option>
+                    <option value="日本/美国">日本/美国</option>
+                    <option value="柬埔寨">柬埔寨</option>
+                    <option value="欧洲">欧洲</option>
+                    <option value="欧洲多国">欧洲多国</option>
+                    <option value="比利时/法国">比利时/法国</option>
+                    <option value="法国">法国</option>
+                    <option value="法国,德国">法国,德国</option>
+                    <option value="法国,摩洛哥">法国,摩洛哥</option>
+                    <option value="法国/中国大陆">法国/中国大陆</option>
+                    <option value="法国/伊拉克">法国/伊拉克</option>
+                    <option value="法国/加拿大">法国/加拿大</option>
+                    <option value="法国/德国">法国/德国</option>
+                    <option value="法国/意大利">法国/意大利</option>
+                    <option value="法国/日本">法国/日本</option>
+                    <option value="法国/比利时">法国/比利时</option>
+                </select>
+            </label>
+            <label>
+                <span>年份</span>
+                <select data-filter-select="year">
+                    <option value="">全部</option>
+                    <option value="2029">2029</option>
+                    <option value="2028">2028</option>
+                    <option value="2027">2027</option>
+                    <option value="2026">2026</option>
+                    <option value="2025">2025</option>
+                    <option value="2024">2024</option>
+                    <option value="2023">2023</option>
+                    <option value="2022">2022</option>
+                    <option value="2021">2021</option>
+                    <option value="2020">2020</option>
+                    <option value="2019">2019</option>
+                    <option value="2018">2018</option>
+                    <option value="2017">2017</option>
+                    <option value="2016">2016</option>
+                    <option value="2015">2015</option>
+                    <option value="2014">2014</option>
+                    <option value="2013">2013</option>
+                    <option value="2012">2012</option>
+                    <option value="2011">2011</option>
+                    <option value="2010">2010</option>
+                    <option value="2009">2009</option>
+                    <option value="2008">2008</option>
+                    <option value="2007">2007</option>
+                    <option value="2006">2006</option>
+                    <option value="2005">2005</option>
+                    <option value="2004">2004</option>
+                    <option value="2003">2003</option>
+                    <option value="2002">2002</option>
+                    <option value="2001">2001</option>
+                    <option value="2000">2000</option>
+                    <option value="1999">1999</option>
+                    <option value="1998">1998</option>
+                    <option value="1997">1997</option>
+                    <option value="1996">1996</option>
+                    <option value="1995">1995</option>
+                    <option value="1994">1994</option>
+                    <option value="1993">1993</option>
+                    <option value="1992">1992</option>
+                    <option value="1991">1991</option>
+                    <option value="1990">1990</option>
+                    <option value="1989">1989</option>
+                    <option value="1988">1988</option>
+                    <option value="1987">1987</option>
+                    <option value="1986">1986</option>
+                    <option value="1985">1985</option>
+                    <option value="1983">1983</option>
+                    <option value="1982">1982</option>
+                    <option value="1981">1981</option>
+                    <option value="1980">1980</option>
+                    <option value="1979">1979</option>
+                    <option value="1978">1978</option>
+                    <option value="1975">1975</option>
+                    <option value="1974">1974</option>
+                    <option value="1973">1973</option>
+                    <option value="1972">1972</option>
+                    <option value="1971">1971</option>
+                    <option value="1969">1969</option>
+                    <option value="1967">1967</option>
+                    <option value="1965">1965</option>
+                    <option value="1964">1964</option>
+                    <option value="1962">1962</option>
+                    <option value="1961">1961</option>
+                    <option value="1959">1959</option>
+                    <option value="1958">1958</option>
+                    <option value="1955">1955</option>
+                    <option value="1950">1950</option>
+                </select>
+            </label>
+            <button type="button" class="ghost-button" data-filter-clear>重置</button>
+        </div>
+            <div class="movie-grid ranking-grid large-grid" data-card-grid>
+            <article class="movie-card" data-title="挖掘者" data-region="西班牙" data-type="电影" data-year="2025" data-genre="悬疑,惊悚" data-tags="考古恐怖 邪教 克苏鲁">
+                <a class="poster-link" href="./movie-0332.html" aria-label="挖掘者">
+                    <img src="./32.jpg" alt="挖掘者" loading="lazy">
+                    <span class="rank-badge">1</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0332.html">挖掘者</a></h3>
+                    <p class="movie-meta">西班牙 · 电影 · 悬疑,惊悚</p>
+                    <p class="movie-line">考古队在古罗马遗址下挖出了一个从未记载过的文明,同时也挖出了“饥饿”。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="最后的面具" data-region="意大利" data-type="电影" data-year="2024" data-genre="悬疑/惊悚" data-tags="威尼斯狂欢节 面具杀人魔 身份互换">
+                <a class="poster-link" href="./movie-0732.html" aria-label="最后的面具">
+                    <img src="./132.jpg" alt="最后的面具" loading="lazy">
+                    <span class="rank-badge">2</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0732.html">最后的面具</a></h3>
+                    <p class="movie-meta">意大利 · 电影 · 悬疑/惊悚</p>
+                    <p class="movie-line">威尼斯狂欢节上,七个戴着相同面具的人被邀请到一座孤岛,其中一个是真正的杀人魔。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="欲望熊市" data-region="加拿大" data-type="电视剧" data-year="2024" data-genre="喜剧,同性" data-tags="熊熊社区 黑色幽默 职场 社群 欲望">
+                <a class="poster-link" href="./movie-1506.html" aria-label="欲望熊市">
+                    <img src="./6.jpg" alt="欲望熊市" loading="lazy">
+                    <span class="rank-badge">3</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1506.html">欲望熊市</a></h3>
+                    <p class="movie-meta">加拿大 · 电视剧 · 喜剧,同性</p>
+                    <p class="movie-line">全球最大熊族社交APP的后台崩溃,让所有人的暗恋、劈腿和幻想同时公开了。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="22对决地球" data-region="英国/美国" data-type="电影" data-year="2025" data-genre="喜剧/科幻" data-tags="外星入侵 数字幽默 低成本高概念 英式冷幽默">
+                <a class="poster-link" href="./movie-1516.html" aria-label="22对决地球">
+                    <img src="./16.jpg" alt="22对决地球" loading="lazy">
+                    <span class="rank-badge">4</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1516.html">22对决地球</a></h3>
+                    <p class="movie-meta">英国/美国 · 电影 · 喜剧/科幻</p>
+                    <p class="movie-line">银河系最致命的22位杀手入侵地球,却发现这里的Wi-Fi密码居然比打败人类还难破解。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="甜蜜的东方" data-region="中国大陆" data-type="电影" data-year="2025" data-genre="爱情、文艺、公路" data-tags="南北差异 寻根 糖画">
+                <a class="poster-link" href="./movie-1542.html" aria-label="甜蜜的东方">
+                    <img src="./42.jpg" alt="甜蜜的东方" loading="lazy">
+                    <span class="rank-badge">5</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1542.html">甜蜜的东方</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 爱情、文艺、公路</p>
+                    <p class="movie-line">一个四川女孩带着一罐父亲做的辣椒酱,骑车横穿中国去找东北网友。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="吉姆·加菲根:宇宙先生" data-region="美国" data-type="综艺" data-year="2024" data-genre="喜剧,脱口秀,科幻" data-tags="单口喜剧 天文 冷幽默">
+                <a class="poster-link" href="./movie-1845.html" aria-label="吉姆·加菲根:宇宙先生">
+                    <img src="./45.jpg" alt="吉姆·加菲根:宇宙先生" loading="lazy">
+                    <span class="rank-badge">6</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1845.html">吉姆·加菲根:宇宙先生</a></h3>
+                    <p class="movie-meta">美国 · 综艺 · 喜剧,脱口秀,科幻</p>
+                    <p class="movie-line">喜剧演员吉姆·加菲根用他一贯的丧气风格,讲述自己如何被外星人绑架并评为“宇宙最无聊先生”。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="雪中悍刀行第二季" data-region="中国大陆" data-type="剧集" data-year="2025" data-genre="古装、武侠、权谋" data-tags="江湖 庙堂 成长 宿命">
+                <a class="poster-link" href="./movie-0007.html" aria-label="雪中悍刀行第二季">
+                    <img src="./7.jpg" alt="雪中悍刀行第二季" loading="lazy">
+                    <span class="rank-badge">7</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0007.html">雪中悍刀行第二季</a></h3>
+                    <p class="movie-meta">中国大陆 · 剧集 · 古装、武侠、权谋</p>
+                    <p class="movie-line">徐凤年二次入江湖,为寻母亲被害真相,却意外揭开了北凉与离阳王朝之间一场持续三十年的惊天骗局。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="兔子杀人啊!" data-region="日本" data-type="剧集" data-year="2025" data-genre="恐怖,喜剧" data-tags="萌物反派 血浆 黑色幽默 诅咒">
+                <a class="poster-link" href="./movie-0333.html" aria-label="兔子杀人啊!">
+                    <img src="./33.jpg" alt="兔子杀人啊!" loading="lazy">
+                    <span class="rank-badge">8</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0333.html">兔子杀人啊!</a></h3>
+                    <p class="movie-meta">日本 · 剧集 · 恐怖,喜剧</p>
+                    <p class="movie-line">小镇突然被一只戴头套的巨型兔子袭击,它的杀人方式可爱又致命。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="黑色武士" data-region="美国" data-type="电影" data-year="2025" data-genre="动作,科幻" data-tags="反英雄 赛博朋克 武士刀 黑暗未来 独行侠">
+                <a class="poster-link" href="./movie-0982.html" aria-label="黑色武士">
+                    <img src="./82.jpg" alt="黑色武士" loading="lazy">
+                    <span class="rank-badge">9</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0982.html">黑色武士</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 动作,科幻</p>
+                    <p class="movie-line">在资本操控的赛博都市里,一名身穿漆黑甲胄的独行武士,成为了贫民窟唯一的“法外正义”。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="雪王之奇幻沙州" data-region="中国大陆" data-type="剧集" data-year="2026" data-genre="古装奇幻" data-tags="冒险 动作 权力 奇幻">
+                <a class="poster-link" href="./movie-1713.html" aria-label="雪王之奇幻沙州">
+                    <img src="./63.jpg" alt="雪王之奇幻沙州" loading="lazy">
+                    <span class="rank-badge">10</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1713.html">雪王之奇幻沙州</a></h3>
+                    <p class="movie-meta">中国大陆 · 剧集 · 古装奇幻</p>
+                    <p class="movie-line">失忆的雪国皇子在沙漠绿洲中醒来,发现自己竟成了仇家沙州城的奴隶。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="三松村第一季" data-region="中国大陆" data-type="电视剧" data-year="2024" data-genre="悬疑,犯罪" data-tags="小镇 民俗 连环案 实力派">
+                <a class="poster-link" href="./movie-1759.html" aria-label="三松村第一季">
+                    <img src="./109.jpg" alt="三松村第一季" loading="lazy">
+                    <span class="rank-badge">11</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1759.html">三松村第一季</a></h3>
+                    <p class="movie-meta">中国大陆 · 电视剧 · 悬疑,犯罪</p>
+                    <p class="movie-line">三棵古松守护的宁静小镇,一口百年古井中惊现现代尸骨,将五个家族尘封的秘密全部挖出。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="爱情,说来可笑" data-region="法国" data-type="电影" data-year="2024" data-genre="爱情,喜剧,剧情" data-tags="巴黎故事 浪漫轻喜 阴差阳错 中年之恋">
+                <a class="poster-link" href="./movie-0470.html" aria-label="爱情,说来可笑">
+                    <img src="./20.jpg" alt="爱情,说来可笑" loading="lazy">
+                    <span class="rank-badge">12</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0470.html">爱情,说来可笑</a></h3>
+                    <p class="movie-meta">法国 · 电影 · 爱情,喜剧,剧情</p>
+                    <p class="movie-line">一个社恐程序员和一个话痨离婚律师阴差阳错地通过一部丢失的手机,开始了整座巴黎的寻找之旅。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="生命之环" data-region="日本" data-type="剧集" data-year="2026" data-genre="科幻/悬疑/伦理" data-tags="轮回 医学伦理 克隆 身份认同 岛国奇谈">
+                <a class="poster-link" href="./movie-0911.html" aria-label="生命之环">
+                    <img src="./11.jpg" alt="生命之环" loading="lazy">
+                    <span class="rank-badge">13</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0911.html">生命之环</a></h3>
+                    <p class="movie-meta">日本 · 剧集 · 科幻/悬疑/伦理</p>
+                    <p class="movie-line">一座神秘的环形岛屿医院,能让濒死者的意识以付费克隆体的形式重生,但代价是成为“生命之环”的实验品。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="开心告别派对" data-region="中国香港" data-type="电影" data-year="2024" data-genre="剧情,喜剧" data-tags="临终关怀 黑色幽默 亲情 安乐死 派对">
+                <a class="poster-link" href="./movie-1490.html" aria-label="开心告别派对">
+                    <img src="./140.jpg" alt="开心告别派对" loading="lazy">
+                    <span class="rank-badge">14</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1490.html">开心告别派对</a></h3>
+                    <p class="movie-meta">中国香港 · 电影 · 剧情,喜剧</p>
+                    <p class="movie-line">身患绝症的老太太决定在生前举办自己的“告别派对”,并要求所有来宾只能笑,不许哭。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="新娘航班" data-region="荷兰,新西兰" data-type="电影" data-year="2024" data-genre="剧情,爱情,历史" data-tags="婚姻 移民 选择 空中旅行 命运">
+                <a class="poster-link" href="./movie-1586.html" aria-label="新娘航班">
+                    <img src="./86.jpg" alt="新娘航班" loading="lazy">
+                    <span class="rank-badge">15</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1586.html">新娘航班</a></h3>
+                    <p class="movie-meta">荷兰,新西兰 · 电影 · 剧情,爱情,历史</p>
+                    <p class="movie-line">一班载满战争新娘的航班,将三个女人的命运与一个男人的心紧紧系在一起。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="球恋大满贯" data-region="韩国" data-type="剧集" data-year="2025" data-genre="浪漫喜剧,运动" data-tags="网球 合约情侣 运动康复">
+                <a class="poster-link" href="./movie-0199.html" aria-label="球恋大满贯">
+                    <img src="./49.jpg" alt="球恋大满贯" loading="lazy">
+                    <span class="rank-badge">16</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0199.html">球恋大满贯</a></h3>
+                    <p class="movie-meta">韩国 · 剧集 · 浪漫喜剧,运动</p>
+                    <p class="movie-line">一名退役网球女将和当红男明星签下假恋爱合约,条件是——必须同时拿下混双大满贯。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="怪侠小可怜" data-region="法国" data-type="电影" data-year="2024" data-genre="喜剧,冒险" data-tags="孤儿 劫富济贫 法式幽默 反英雄">
+                <a class="poster-link" href="./movie-0748.html" aria-label="怪侠小可怜">
+                    <img src="./148.jpg" alt="怪侠小可怜" loading="lazy">
+                    <span class="rank-badge">17</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0748.html">怪侠小可怜</a></h3>
+                    <p class="movie-meta">法国 · 电影 · 喜剧,冒险</p>
+                    <p class="movie-line">巴黎地下墓穴里住着一个瘦弱少年,他用一套荒诞的“侠义法则”把整个上流社会搅得天翻地覆。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="第5个空弹壳" data-region="中国大陆" data-type="电影" data-year="2025" data-genre="犯罪/悬疑" data-tags="连环枪击 退役警察 复仇 弹道分析">
+                <a class="poster-link" href="./movie-1355.html" aria-label="第5个空弹壳">
+                    <img src="./5.jpg" alt="第5个空弹壳" loading="lazy">
+                    <span class="rank-badge">18</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1355.html">第5个空弹壳</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 犯罪/悬疑</p>
+                    <p class="movie-line">退休刑警发现20年前导致他离职的悬案再现,而弹道证据全部指向他自己。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="软玉温香抱满怀" data-region="中国台湾" data-type="电影" data-year="2024" data-genre="爱情/喜剧" data-tags="床垫测试员 假结婚 同住屋檐下 甜蜜反差 都市职场">
+                <a class="poster-link" href="./movie-1472.html" aria-label="软玉温香抱满怀">
+                    <img src="./122.jpg" alt="软玉温香抱满怀" loading="lazy">
+                    <span class="rank-badge">19</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1472.html">软玉温香抱满怀</a></h3>
+                    <p class="movie-meta">中国台湾 · 电影 · 爱情/喜剧</p>
+                    <p class="movie-line">一个对床垫极其挑剔的女人与一个只想凑合过日子的男人,因为一张床被迫开启了“同居大作战”。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="新阴阳魔界第二季" data-region="美国" data-type="剧集" data-year="2024" data-genre="科幻/悬疑/惊悚" data-tags="单元剧 寓言 反转 心理恐怖 社会隐喻">
+                <a class="poster-link" href="./movie-1570.html" aria-label="新阴阳魔界第二季">
+                    <img src="./70.jpg" alt="新阴阳魔界第二季" loading="lazy">
+                    <span class="rank-badge">20</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1570.html">新阴阳魔界第二季</a></h3>
+                    <p class="movie-meta">美国 · 剧集 · 科幻/悬疑/惊悚</p>
+                    <p class="movie-line">重启版第二季,10个独立的离奇故事,探讨AI、算法、记忆删除后的恐怖人性。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="凯撒万岁" data-region="美国" data-type="电影" data-year="2024" data-genre="奇幻喜剧" data-tags="时空穿越 罗马帝国 现代职场 荒诞">
+                <a class="poster-link" href="./movie-1635.html" aria-label="凯撒万岁">
+                    <img src="./135.jpg" alt="凯撒万岁" loading="lazy">
+                    <span class="rank-badge">21</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1635.html">凯撒万岁</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 奇幻喜剧</p>
+                    <p class="movie-line">当罗马帝国的凯撒大帝被闪电劈中,醒来后变成了现代广告公司的卑微乙方。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="末日巡逻队第四季" data-region="美国" data-type="剧集" data-year="2026" data-genre="科幻,动作" data-tags="超英 疯狂 平行世界">
+                <a class="poster-link" href="./movie-1983.html" aria-label="末日巡逻队第四季">
+                    <img src="./33.jpg" alt="末日巡逻队第四季" loading="lazy">
+                    <span class="rank-badge">22</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1983.html">末日巡逻队第四季</a></h3>
+                    <p class="movie-meta">美国 · 剧集 · 科幻,动作</p>
+                    <p class="movie-line">末日巡逻队被扔进一个“所有反派都赢了”的平行地球,而他们是唯一记得原本世界的人。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="地狱疆场" data-region="韩国" data-type="电影" data-year="2026" data-genre="战争/动作/历史" data-tags="朝鲜战争 人盾战术 兄弟相残 长镜头">
+                <a class="poster-link" href="./movie-0906.html" aria-label="地狱疆场">
+                    <img src="./6.jpg" alt="地狱疆场" loading="lazy">
+                    <span class="rank-badge">23</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0906.html">地狱疆场</a></h3>
+                    <p class="movie-meta">韩国 · 电影 · 战争/动作/历史</p>
+                    <p class="movie-line">朝鲜战争白马山战役中,被双方军队同时抛弃的十一人,在雷区和狙击手的夹缝中试图穿越一片名为“地狱”的高地。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="奇异的爱情" data-region="泰国" data-type="剧集" data-year="2024" data-genre="爱情,奇幻,喜剧" data-tags="灵魂互换 老少恋 泰式搞笑 催泪弹">
+                <a class="poster-link" href="./movie-1288.html" aria-label="奇异的爱情">
+                    <img src="./88.jpg" alt="奇异的爱情" loading="lazy">
+                    <span class="rank-badge">24</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1288.html">奇异的爱情</a></h3>
+                    <p class="movie-meta">泰国 · 剧集 · 爱情,奇幻,喜剧</p>
+                    <p class="movie-line">七十岁的老奶奶和十九岁的叛逆孙子意外互换身体,孙子用奶奶的身体重遇了初恋爷爷的鬼魂。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="战旗如画" data-region="中国大陆" data-type="电影" data-year="2025" data-genre="战争,历史,动作" data-tags="抗美援朝 狙击手 兄弟连 真实改编">
+                <a class="poster-link" href="./movie-1623.html" aria-label="战旗如画">
+                    <img src="./123.jpg" alt="战旗如画" loading="lazy">
+                    <span class="rank-badge">25</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1623.html">战旗如画</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 战争,历史,动作</p>
+                    <p class="movie-line">抗美援朝战场上,一支只剩下七人的志愿军连队,为了掩护大部队撤退,要在阵地上坚守三天三夜。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="诱惑者的日记" data-region="丹麦" data-type="剧集" data-year="2026" data-genre="剧情/爱情/历史" data-tags="克尔凯郭尔 哲学 订婚 焦虑 引诱">
+                <a class="poster-link" href="./movie-0730.html" aria-label="诱惑者的日记">
+                    <img src="./130.jpg" alt="诱惑者的日记" loading="lazy">
+                    <span class="rank-badge">26</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0730.html">诱惑者的日记</a></h3>
+                    <p class="movie-meta">丹麦 · 剧集 · 剧情/爱情/历史</p>
+                    <p class="movie-line">存在主义之父克尔凯郭尔在临终前,撕毁与挚爱的婚约,并将其写成一幕幕精心设计的情感实验。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="铁血战士" data-region="美国" data-type="电影" data-year="2026" data-genre="动作/科幻/惊悚" data-tags="外星猎手 丛林战 硬汉 重启">
+                <a class="poster-link" href="./movie-0878.html" aria-label="铁血战士">
+                    <img src="./128.jpg" alt="铁血战士" loading="lazy">
+                    <span class="rank-badge">27</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0878.html">铁血战士</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 动作/科幻/惊悚</p>
+                    <p class="movie-line">一支精英缉毒小队在菲律宾丛林遭遇外星猎手,他们发现自己面对的不仅是毒品 Cartel,还有来自星际的 trophy hunter。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="铁证悬案第七季" data-region="美国" data-type="剧集" data-year="2025" data-genre="犯罪/悬疑" data-tags="单元剧 年代跨度 社会事件">
+                <a class="poster-link" href="./movie-0882.html" aria-label="铁证悬案第七季">
+                    <img src="./132.jpg" alt="铁证悬案第七季" loading="lazy">
+                    <span class="rank-badge">28</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0882.html">铁证悬案第七季</a></h3>
+                    <p class="movie-meta">美国 · 剧集 · 犯罪/悬疑</p>
+                    <p class="movie-line">费城警队重启尘封卷宗,本季将跨越1980年代迪斯科热潮到2020年疫情封锁期间的七桩离奇命案。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="花间一倾城" data-region="中国大陆" data-type="电影" data-year="2024" data-genre="古装奇幻爱情" data-tags="绝美虐恋 画师 花妖 轮回">
+                <a class="poster-link" href="./movie-1045.html" aria-label="花间一倾城">
+                    <img src="./145.jpg" alt="花间一倾城" loading="lazy">
+                    <span class="rank-badge">29</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1045.html">花间一倾城</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 古装奇幻爱情</p>
+                    <p class="movie-line">失忆画师为寻梦而画,笔下的牡丹竟化作倾城美人与他重逢,代价却是他的生命。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="我的礼物" data-region="西班牙" data-type="电影" data-year="2025" data-genre="惊悚/悬疑" data-tags="生日诅咒 层层反转 密室推理">
+                <a class="poster-link" href="./movie-1252.html" aria-label="我的礼物">
+                    <img src="./52.jpg" alt="我的礼物" loading="lazy">
+                    <span class="rank-badge">30</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1252.html">我的礼物</a></h3>
+                    <p class="movie-meta">西班牙 · 电影 · 惊悚/悬疑</p>
+                    <p class="movie-line">女孩三十岁生日当天收到一份匿名礼物:一个U盘,里面是二十年前她失踪姐姐的全套谋杀录像。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="刺客教条:权势" data-region="美国" data-type="电影" data-year="2025" data-genre="动作,科幻,冒险" data-tags="基因记忆 暗杀 圣殿骑士 信仰之跃">
+                <a class="poster-link" href="./movie-1616.html" aria-label="刺客教条:权势">
+                    <img src="./116.jpg" alt="刺客教条:权势" loading="lazy">
+                    <span class="rank-badge">31</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1616.html">刺客教条:权势</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 动作,科幻,冒险</p>
+                    <p class="movie-line">一个现代厨师被强行接入祖先——罗马帝国时期一名黑人刺客的记忆,去阻止一个能改写人类契约的圣物。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="夜中行" data-region="韩国" data-type="电影" data-year="2024" data-genre="惊悚,悬疑" data-tags="深夜出租车 乘客谎言 反转 单场景">
+                <a class="poster-link" href="./movie-1769.html" aria-label="夜中行">
+                    <img src="./119.jpg" alt="夜中行" loading="lazy">
+                    <span class="rank-badge">32</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1769.html">夜中行</a></h3>
+                    <p class="movie-meta">韩国 · 电影 · 惊悚,悬疑</p>
+                    <p class="movie-line">一位夜班出租车司机连续三晚接到同一个目的地订单,但每个上车的人,都宣称自己是“真正的人类”。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="每天死亡的男人" data-region="法国" data-type="剧集" data-year="2025" data-genre="科幻,悬疑,爱情" data-tags="时间重置 记忆保留 存在主义 烧脑">
+                <a class="poster-link" href="./movie-1941.html" aria-label="每天死亡的男人">
+                    <img src="./141.jpg" alt="每天死亡的男人" loading="lazy">
+                    <span class="rank-badge">33</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1941.html">每天死亡的男人</a></h3>
+                    <p class="movie-meta">法国 · 剧集 · 科幻,悬疑,爱情</p>
+                    <p class="movie-line">每天早上醒来,他都会死于同一起爆炸,只有一位陌生女人记得他每次死亡的过程。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="人海绿皮书粤语" data-region="中国香港" data-type="电影" data-year="2024" data-genre="剧情喜剧" data-tags="移民中介 黑色幽默 粤语原声 身份认同">
+                <a class="poster-link" href="./movie-0388.html" aria-label="人海绿皮书粤语">
+                    <img src="./88.jpg" alt="人海绿皮书粤语" loading="lazy">
+                    <span class="rank-badge">34</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0388.html">人海绿皮书粤语</a></h3>
+                    <p class="movie-meta">中国香港 · 电影 · 剧情喜剧</p>
+                    <p class="movie-line">一个移民中介靠一本假“绿皮书”骗了上百人,却发现自己也是被卖的货物。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="34号跑道" data-region="英国" data-type="电影" data-year="2024" data-genre="悬疑,剧情" data-tags="航空 记忆碎片 心理博弈">
+                <a class="poster-link" href="./movie-0779.html" aria-label="34号跑道">
+                    <img src="./29.jpg" alt="34号跑道" loading="lazy">
+                    <span class="rank-badge">35</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0779.html">34号跑道</a></h3>
+                    <p class="movie-meta">英国 · 电影 · 悬疑,剧情</p>
+                    <p class="movie-line">一架失联客机34年后在同一条跑道上凭空出现,机上乘客容颜未老。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="爱上男主播" data-region="中国" data-type="电视剧" data-year="2024" data-genre="爱情/喜剧/职场" data-tags="电台 双向暗恋 声控">
+                <a class="poster-link" href="./movie-1727.html" aria-label="爱上男主播">
+                    <img src="./77.jpg" alt="爱上男主播" loading="lazy">
+                    <span class="rank-badge">36</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1727.html">爱上男主播</a></h3>
+                    <p class="movie-meta">中国 · 电视剧 · 爱情/喜剧/职场</p>
+                    <p class="movie-line">一个夜间情感电台的女导播,每天都在直播间玻璃窗外,看着自己暗恋的男主播安慰万千失眠女性,却不知道他在话筒关闭的那一刻,说的都是对她的告白。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="爱情小说" data-region="中国" data-type="电影" data-year="2024" data-genre="爱情,剧情,文艺" data-tags="作家 代笔 抄袭 自我认同 虐恋">
+                <a class="poster-link" href="./movie-1740.html" aria-label="爱情小说">
+                    <img src="./90.jpg" alt="爱情小说" loading="lazy">
+                    <span class="rank-badge">37</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1740.html">爱情小说</a></h3>
+                    <p class="movie-meta">中国 · 电影 · 爱情,剧情,文艺</p>
+                    <p class="movie-line">畅销爱情小说家被曝代笔,而真正的作者是她从未见过面的初恋。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="黑暗魔法书" data-region="英国" data-type="电影" data-year="2025" data-genre="恐怖/奇幻/悬疑" data-tags="民俗恐怖 诅咒 古籍 反转">
+                <a class="poster-link" href="./movie-1894.html" aria-label="黑暗魔法书">
+                    <img src="./94.jpg" alt="黑暗魔法书" loading="lazy">
+                    <span class="rank-badge">38</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1894.html">黑暗魔法书</a></h3>
+                    <p class="movie-meta">英国 · 电影 · 恐怖/奇幻/悬疑</p>
+                    <p class="movie-line">民俗学者发现一本“魔法书”,每念一个咒语,书上的字就会消失一行,同时现实中的一个人会失踪。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="我们社群" data-region="英国" data-type="剧集" data-year="2026" data-genre="科幻,悬疑,剧情" data-tags="社交网络 算法 乌托邦 隐私">
+                <a class="poster-link" href="./movie-0129.html" aria-label="我们社群">
+                    <img src="./129.jpg" alt="我们社群" loading="lazy">
+                    <span class="rank-badge">39</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0129.html">我们社群</a></h3>
+                    <p class="movie-meta">英国 · 剧集 · 科幻,悬疑,剧情</p>
+                    <p class="movie-line">一个完美的社交APP承诺治愈所有孤独,直到用户们发现,他们的“朋友”全是AI扮演的已故之人。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="星粉红色" data-region="中国台湾" data-type="电影" data-year="2024" data-genre="爱情/奇幻/剧情" data-tags="天文 绝症 色彩 治愈 催泪">
+                <a class="poster-link" href="./movie-0372.html" aria-label="星粉红色">
+                    <img src="./72.jpg" alt="星粉红色" loading="lazy">
+                    <span class="rank-badge">40</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0372.html">星粉红色</a></h3>
+                    <p class="movie-meta">中国台湾 · 电影 · 爱情/奇幻/剧情</p>
+                    <p class="movie-line">一位色盲天文摄影师发现,只有在每年粉红色流星雨出现的十二秒内,他才能看到真正的红色——那是他暗恋女孩头发的颜色。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="孽恋" data-region="日本" data-type="电影" data-year="2024" data-genre="惊悚爱情" data-tags="畸恋 囚禁 斯德哥尔摩 反转 复仇">
+                <a class="poster-link" href="./movie-0668.html" aria-label="孽恋">
+                    <img src="./68.jpg" alt="孽恋" loading="lazy">
+                    <span class="rank-badge">41</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0668.html">孽恋</a></h3>
+                    <p class="movie-meta">日本 · 电影 · 惊悚爱情</p>
+                    <p class="movie-line">被囚禁地下室五年后,女人爱上了绑架犯,但警察告诉她:你才是当年的绑架犯。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="蜡笔小新:我的超时空新娘" data-region="日本" data-type="电影" data-year="2025" data-genre="动画、喜剧、科幻" data-tags="穿越 童婚 末日">
+                <a class="poster-link" href="./movie-1500.html" aria-label="蜡笔小新:我的超时空新娘">
+                    <img src="./150.jpg" alt="蜡笔小新:我的超时空新娘" loading="lazy">
+                    <span class="rank-badge">42</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1500.html">蜡笔小新:我的超时空新娘</a></h3>
+                    <p class="movie-meta">日本 · 电影 · 动画、喜剧、科幻</p>
+                    <p class="movie-line">一个来自未来的美少女自称是小新的新娘,她说如果不跟她结婚,世界就会毁灭。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="伪装" data-region="中国大陆" data-type="电影" data-year="2025" data-genre="悬疑/犯罪" data-tags="身份互换 卧底 烧脑 反转">
+                <a class="poster-link" href="./movie-1945.html" aria-label="伪装">
+                    <img src="./145.jpg" alt="伪装" loading="lazy">
+                    <span class="rank-badge">43</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1945.html">伪装</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 悬疑/犯罪</p>
+                    <p class="movie-line">一名患有脸盲症的刑警为破获连环命案,不得不卧底进入一个全员整容的犯罪集团。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="古剑奇谭之厌火之乱" data-region="中国大陆" data-type="网络电影" data-year="2024" data-genre="古装,奇幻" data-tags="游戏改编 妖兽 燃向 特效大片 冒险">
+                <a class="poster-link" href="./movie-0076.html" aria-label="古剑奇谭之厌火之乱">
+                    <img src="./76.jpg" alt="古剑奇谭之厌火之乱" loading="lazy">
+                    <span class="rank-badge">44</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0076.html">古剑奇谭之厌火之乱</a></h3>
+                    <p class="movie-meta">中国大陆 · 网络电影 · 古装,奇幻</p>
+                    <p class="movie-line">襄铃为寻找身世之谜深入厌火国废墟,却意外唤醒上古火神,引发了人间与异界的战火。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="爱的使命" data-region="泰国" data-type="剧集" data-year="2025" data-genre="爱情/动作/剧情" data-tags="特工 先婚后爱 欢喜冤家 守护 高颜值">
+                <a class="poster-link" href="./movie-0206.html" aria-label="爱的使命">
+                    <img src="./56.jpg" alt="爱的使命" loading="lazy">
+                    <span class="rank-badge">45</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0206.html">爱的使命</a></h3>
+                    <p class="movie-meta">泰国 · 剧集 · 爱情/动作/剧情</p>
+                    <p class="movie-line">一个王牌特工为执行保护任务,被迫与刁蛮任性的富家千金假结婚,却在真枪实弹中假戏真做。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="唯一的迪克·格雷戈里" data-region="美国" data-type="电影" data-year="2024" data-genre="传记,喜剧,剧情" data-tags="单口喜剧 民权运动 黑人平权 真实事件改编 幽默">
+                <a class="poster-link" href="./movie-0445.html" aria-label="唯一的迪克·格雷戈里">
+                    <img src="./145.jpg" alt="唯一的迪克·格雷戈里" loading="lazy">
+                    <span class="rank-badge">46</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0445.html">唯一的迪克·格雷戈里</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 传记,喜剧,剧情</p>
+                    <p class="movie-line">上世纪60年代,一位喜剧演员用笑声与饥饿反抗整个种族隔离制度。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="三小强" data-region="中国" data-type="动画电影" data-year="2024" data-genre="喜剧,冒险" data-tags="低幼向 勇敢 友谊 奇幻森林 寓教于乐">
+                <a class="poster-link" href="./movie-0565.html" aria-label="三小强">
+                    <img src="./115.jpg" alt="三小强" loading="lazy">
+                    <span class="rank-badge">47</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0565.html">三小强</a></h3>
+                    <p class="movie-meta">中国 · 动画电影 · 喜剧,冒险</p>
+                    <p class="movie-line">森林里最胆小的三只小动物,为了寻找能让妈妈复活的“彩虹之心”,踏上了搞笑又惊险的旅程。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="王牌二哈" data-region="中国大陆" data-type="电影" data-year="2026" data-genre="喜剧/动画/军事" data-tags="萌宠 特工 爆笑反差 拯救世界">
+                <a class="poster-link" href="./movie-0684.html" aria-label="王牌二哈">
+                    <img src="./84.jpg" alt="王牌二哈" loading="lazy">
+                    <span class="rank-badge">48</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0684.html">王牌二哈</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 喜剧/动画/军事</p>
+                    <p class="movie-line">一只自恋的哈士奇误入军犬训练基地,却被外星侵略者当成“地球最强王牌特工”。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="野侠游鸾" data-region="中国大陆" data-type="电影" data-year="2028" data-genre="武侠,奇幻,古装" data-tags="女性武侠 妖侠 江湖 复仇 水墨">
+                <a class="poster-link" href="./movie-1019.html" aria-label="野侠游鸾">
+                    <img src="./119.jpg" alt="野侠游鸾" loading="lazy">
+                    <span class="rank-badge">49</span>
+                    <span class="year-badge">2028</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1019.html">野侠游鸾</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 武侠,奇幻,古装</p>
+                    <p class="movie-line">被当作灾星赶出师门的少女习得野狐仙术,骑着一只神话巨鸟游鸾,回来对抗掀起腥风血雨的伪君子盟主。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="列奥纳多" data-region="意大利/英国" data-type="电视剧" data-year="2025" data-genre="传记,历史,悬疑" data-tags="达芬奇 文艺复兴 双线叙事 天才 阴谋">
+                <a class="poster-link" href="./movie-1618.html" aria-label="列奥纳多">
+                    <img src="./118.jpg" alt="列奥纳多" loading="lazy">
+                    <span class="rank-badge">50</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1618.html">列奥纳多</a></h3>
+                    <p class="movie-meta">意大利/英国 · 电视剧 · 传记,历史,悬疑</p>
+                    <p class="movie-line">达芬奇临终前将画作全部涂黑,女学徒为修复它们,发现每幅画下都藏着一桩未破的谋杀案。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="皮行者" data-region="美国/加拿大" data-type="剧集" data-year="2024" data-genre="科幻/悬疑/恐怖" data-tags="纳瓦霍传说 变形生物 心理惊悚">
+                <a class="poster-link" href="./movie-0187.html" aria-label="皮行者">
+                    <img src="./37.jpg" alt="皮行者" loading="lazy">
+                    <span class="rank-badge">51</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0187.html">皮行者</a></h3>
+                    <p class="movie-meta">美国/加拿大 · 剧集 · 科幻/悬疑/恐怖</p>
+                    <p class="movie-line">荒漠小镇频发失踪案,联邦探员发现凶手能完美复制受害者的外表与记忆。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="缘来你是苏小姐" data-region="中国大陆" data-type="剧集" data-year="2024" data-genre="爱情,喜剧" data-tags="替身 错位 甜宠 职场">
+                <a class="poster-link" href="./movie-0900.html" aria-label="缘来你是苏小姐">
+                    <img src="./150.jpg" alt="缘来你是苏小姐" loading="lazy">
+                    <span class="rank-badge">52</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0900.html">缘来你是苏小姐</a></h3>
+                    <p class="movie-meta">中国大陆 · 剧集 · 爱情,喜剧</p>
+                    <p class="movie-line">冷酷总裁要娶“苏小姐”冲喜,结果找来了三个叫苏小姐的假货,唯独漏掉了真正的苏小姐。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="看到他们就会明白" data-region="日本" data-type="剧集" data-year="2024" data-genre="家庭,剧情,悬疑" data-tags="婚姻 代际 秘密 伦理 社会">
+                <a class="poster-link" href="./movie-0991.html" aria-label="看到他们就会明白">
+                    <img src="./91.jpg" alt="看到他们就会明白" loading="lazy">
+                    <span class="rank-badge">53</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0991.html">看到他们就会明白</a></h3>
+                    <p class="movie-meta">日本 · 剧集 · 家庭,剧情,悬疑</p>
+                    <p class="movie-line">三对夫妻在家族聚会上被迫玩“手机公开游戏”,结果每个人都有一条必须用死来掩盖的信息。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="摩玉玄奇" data-region="中国大陆" data-type="电视剧" data-year="2024" data-genre="奇幻,爱情,古装" data-tags="玉佩 时空循环 替身 甜虐">
+                <a class="poster-link" href="./movie-1069.html" aria-label="摩玉玄奇">
+                    <img src="./19.jpg" alt="摩玉玄奇" loading="lazy">
+                    <span class="rank-badge">54</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1069.html">摩玉玄奇</a></h3>
+                    <p class="movie-meta">中国大陆 · 电视剧 · 奇幻,爱情,古装</p>
+                    <p class="movie-line">现代考古女生触碰古玉佩后,反复穿越成和亲公主,每次死亡都会重启时空。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="追逃" data-region="中国大陆" data-type="剧集" data-year="2025" data-genre="犯罪,悬疑" data-tags="双雄 公路 警匪 人性 反转">
+                <a class="poster-link" href="./movie-1578.html" aria-label="追逃">
+                    <img src="./78.jpg" alt="追逃" loading="lazy">
+                    <span class="rank-badge">55</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1578.html">追逃</a></h3>
+                    <p class="movie-meta">中国大陆 · 剧集 · 犯罪,悬疑</p>
+                    <p class="movie-line">一位因渎职入狱的前刑警队长越狱后,主动劫持了押送他的年轻警察,两人踏上了一场亦敌亦友的亡命追逃。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="夺面煞星宝莱坞" data-region="印度" data-type="电影" data-year="2025" data-genre="动作/喜剧/歌舞" data-tags="变脸 换脸手术 双雄对决 印度式开挂 反转再反转">
+                <a class="poster-link" href="./movie-1593.html" aria-label="夺面煞星宝莱坞">
+                    <img src="./93.jpg" alt="夺面煞星宝莱坞" loading="lazy">
+                    <span class="rank-badge">56</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1593.html">夺面煞星宝莱坞</a></h3>
+                    <p class="movie-meta">印度 · 电影 · 动作/喜剧/歌舞</p>
+                    <p class="movie-line">被毁容的恐怖分子通过换脸手术变成了缉拿他的警长,而警长则顶着恐怖分子的脸进了监狱。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="换櫈仔" data-region="中国台湾" data-type="电影" data-year="2026" data-genre="喜剧/家庭" data-tags="本土文化 交换人生 庙宇 亲情">
+                <a class="poster-link" href="./movie-0155.html" aria-label="换櫈仔">
+                    <img src="./5.jpg" alt="换櫈仔" loading="lazy">
+                    <span class="rank-badge">57</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0155.html">换櫈仔</a></h3>
+                    <p class="movie-meta">中国台湾 · 电影 · 喜剧/家庭</p>
+                    <p class="movie-line">在庙宇“换櫈”仪式上坐错板凳,叛逆少年与八十岁阿嬷灵魂互换,必须重新学会如何当一个人。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="雪之下" data-region="日本" data-type="电影" data-year="2025" data-genre="剧情,悬疑" data-tags="雪山 密室 背叛 极限生存">
+                <a class="poster-link" href="./movie-0433.html" aria-label="雪之下">
+                    <img src="./133.jpg" alt="雪之下" loading="lazy">
+                    <span class="rank-badge">58</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0433.html">雪之下</a></h3>
+                    <p class="movie-meta">日本 · 电影 · 剧情,悬疑</p>
+                    <p class="movie-line">七名登山爱好者被困暴风雪中的木屋,第二天队长死了,而每个人都在雪地里看到了本该已死的自己。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="将死之人" data-region="西班牙/墨西哥" data-type="剧集" data-year="2026" data-genre="悬疑/奇幻/惊悚" data-tags="死亡预知 保险公司 诅咒 群像">
+                <a class="poster-link" href="./movie-0487.html" aria-label="将死之人">
+                    <img src="./37.jpg" alt="将死之人" loading="lazy">
+                    <span class="rank-badge">59</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0487.html">将死之人</a></h3>
+                    <p class="movie-meta">西班牙/墨西哥 · 剧集 · 悬疑/奇幻/惊悚</p>
+                    <p class="movie-line">一家保险公司承保“死亡预测险”,但所有客户都在保险生效前一天,以合同上写明的匪夷所思方式准时死亡。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="魔兽之副本人生" data-region="美国" data-type="剧集" data-year="2025" data-genre="奇幻/喜剧/游戏" data-tags="游戏穿越 魔兽世界 中年危机 公会">
+                <a class="poster-link" href="./movie-0637.html" aria-label="魔兽之副本人生">
+                    <img src="./37.jpg" alt="魔兽之副本人生" loading="lazy">
+                    <span class="rank-badge">60</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0637.html">魔兽之副本人生</a></h3>
+                    <p class="movie-meta">美国 · 剧集 · 奇幻/喜剧/游戏</p>
+                    <p class="movie-line">五个平均年龄45岁的《魔兽世界》老玩家,集体穿越进游戏副本,发现他们只能靠“中年技能”活下去。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="朴花英" data-region="韩国" data-type="电影" data-year="2026" data-genre="剧情/悬疑" data-tags="女性复仇 校园暴力 社会议题 非线性叙事 大反转">
+                <a class="poster-link" href="./movie-0795.html" aria-label="朴花英">
+                    <img src="./45.jpg" alt="朴花英" loading="lazy">
+                    <span class="rank-badge">61</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0795.html">朴花英</a></h3>
+                    <p class="movie-meta">韩国 · 电影 · 剧情/悬疑</p>
+                    <p class="movie-line">消失十年的朴花英突然回来了,带着一个U盘和三本日记,而她回来做的第一件事,是把当年欺负她的所有人请到同一间屋子里。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="学生1号" data-region="中国大陆" data-type="电影" data-year="2025" data-genre="科幻,悬疑,剧情" data-tags="人工智能 教育内卷 克隆人 伦理">
+                <a class="poster-link" href="./movie-0892.html" aria-label="学生1号">
+                    <img src="./142.jpg" alt="学生1号" loading="lazy">
+                    <span class="rank-badge">62</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0892.html">学生1号</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 科幻,悬疑,剧情</p>
+                    <p class="movie-line">一位母亲买下学生1号——一个AI替身,代替女儿上学考试,直到真女儿消失的那天。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="奇门鬼谷粤语" data-region="香港" data-type="电视剧" data-year="2024" data-genre="古装/奇幻/权谋" data-tags="鬼谷子 粤语原声 机关术">
+                <a class="poster-link" href="./movie-0962.html" aria-label="奇门鬼谷粤语">
+                    <img src="./62.jpg" alt="奇门鬼谷粤语" loading="lazy">
+                    <span class="rank-badge">63</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0962.html">奇门鬼谷粤语</a></h3>
+                    <p class="movie-meta">香港 · 电视剧 · 古装/奇幻/权谋</p>
+                    <p class="movie-line">鬼谷子关门弟子操着粤语闯入战国乱世,用奇门遁甲搅动七国风云。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="无眼杀手" data-region="西班牙" data-type="电影" data-year="2025" data-genre="惊悚/悬疑/犯罪" data-tags="盲人 杀手 感官 复仇 反转让">
+                <a class="poster-link" href="./movie-1206.html" aria-label="无眼杀手">
+                    <img src="./6.jpg" alt="无眼杀手" loading="lazy">
+                    <span class="rank-badge">64</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1206.html">无眼杀手</a></h3>
+                    <p class="movie-meta">西班牙 · 电影 · 惊悚/悬疑/犯罪</p>
+                    <p class="movie-line">一个双目失明的前特工,利用远超常人的听觉和触觉,追踪杀害他导盲犬的连环杀手。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="迷网国语" data-region="中国香港" data-type="剧集" data-year="2025" data-genre="悬疑/犯罪/科技" data-tags="网络诈骗 AI换脸 警方">
+                <a class="poster-link" href="./movie-1235.html" aria-label="迷网国语">
+                    <img src="./35.jpg" alt="迷网国语" loading="lazy">
+                    <span class="rank-badge">65</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1235.html">迷网国语</a></h3>
+                    <p class="movie-meta">中国香港 · 剧集 · 悬疑/犯罪/科技</p>
+                    <p class="movie-line">网罪科新人发现,多起电信诈骗案的受害者都在自杀前,收到过“未来的自己”发来的短信。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="瘦虎肥龙" data-region="中国香港" data-type="电影" data-year="2024" data-genre="动作,喜剧,警匪" data-tags="双雄 搭档 体型反差 兄弟情">
+                <a class="poster-link" href="./movie-1615.html" aria-label="瘦虎肥龙">
+                    <img src="./115.jpg" alt="瘦虎肥龙" loading="lazy">
+                    <span class="rank-badge">66</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1615.html">瘦虎肥龙</a></h3>
+                    <p class="movie-meta">中国香港 · 电影 · 动作,喜剧,警匪</p>
+                    <p class="movie-line">一个精瘦的战术大师和一个肥胖的格斗机器,被迫临时组队,保护一名要出庭的顶级女毒枭。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="辣妈正传" data-region="中国大陆" data-type="电视剧" data-year="2024" data-genre="剧情/家庭/喜剧" data-tags="女性生育 职场家庭平衡 真实扎心 幽默">
+                <a class="poster-link" href="./movie-1735.html" aria-label="辣妈正传">
+                    <img src="./85.jpg" alt="辣妈正传" loading="lazy">
+                    <span class="rank-badge">67</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1735.html">辣妈正传</a></h3>
+                    <p class="movie-meta">中国大陆 · 电视剧 · 剧情/家庭/喜剧</p>
+                    <p class="movie-line">一个发誓“绝不生孩子”的职场女强人意外怀孕后,发现当妈比当CEO难一万倍。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="假面骑士极狐" data-region="日本" data-type="电视剧" data-year="2025" data-genre="特摄,动作,科幻" data-tags="生存游戏 欲望大赛 狐狸">
+                <a class="poster-link" href="./movie-1803.html" aria-label="假面骑士极狐">
+                    <img src="./3.jpg" alt="假面骑士极狐" loading="lazy">
+                    <span class="rank-badge">68</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1803.html">假面骑士极狐</a></h3>
+                    <p class="movie-meta">日本 · 电视剧 · 特摄,动作,科幻</p>
+                    <p class="movie-line">在名为“欲望大赛”的生存游戏中,一名自称“极狐”的神秘骑士为了复活心爱之人,一次次重置比赛,挑战神明。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="臭皮匠发财梦" data-region="中国大陆" data-type="电影" data-year="2024" data-genre="喜剧/黑色幽默" data-tags="小人物 荒诞 低成本创业 讽刺">
+                <a class="poster-link" href="./movie-1817.html" aria-label="臭皮匠发财梦">
+                    <img src="./17.jpg" alt="臭皮匠发财梦" loading="lazy">
+                    <span class="rank-badge">69</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1817.html">臭皮匠发财梦</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 喜剧/黑色幽默</p>
+                    <p class="movie-line">三个从小一起长大的修鞋匠,为了搞钱竟把废弃工厂改造成“殡葬主题剧本杀”,结果引来了一具真尸体。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="至尊警犬" data-region="中国香港" data-type="电影" data-year="2025" data-genre="动作,喜剧,警匪" data-tags="警犬 卧底 基因改造">
+                <a class="poster-link" href="./movie-1898.html" aria-label="至尊警犬">
+                    <img src="./98.jpg" alt="至尊警犬" loading="lazy">
+                    <span class="rank-badge">70</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1898.html">至尊警犬</a></h3>
+                    <p class="movie-meta">中国香港 · 电影 · 动作,喜剧,警匪</p>
+                    <p class="movie-line">一只被基因改造的退役警犬拥有超高智商,为替牺牲的主人复仇,它竟潜入黑帮成了“四足卧底”。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="魔鬼骑士" data-region="美国" data-type="电影" data-year="2024" data-genre="动作,奇幻,恐怖" data-tags="中世纪 黑魔法 骑士 穿越 末日">
+                <a class="poster-link" href="./movie-0060.html" aria-label="魔鬼骑士">
+                    <img src="./60.jpg" alt="魔鬼骑士" loading="lazy">
+                    <span class="rank-badge">71</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0060.html">魔鬼骑士</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 动作,奇幻,恐怖</p>
+                    <p class="movie-line">十字军东征时期的圣殿骑士被诅咒穿越到现代洛杉矶,必须保护一名流浪汉手中的圣物。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="贝多芬的谎言" data-region="德国" data-type="电影" data-year="2025" data-genre="剧情,音乐,悬疑" data-tags="古典乐 代笔 天才 伦理">
+                <a class="poster-link" href="./movie-0363.html" aria-label="贝多芬的谎言">
+                    <img src="./63.jpg" alt="贝多芬的谎言" loading="lazy">
+                    <span class="rank-badge">72</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0363.html">贝多芬的谎言</a></h3>
+                    <p class="movie-meta">德国 · 电影 · 剧情,音乐,悬疑</p>
+                    <p class="movie-line">聋子贝多芬的秘密不是耳聋,而是他所有的伟大作品,都来自一个被关在地窖里的女人。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="天涯明月刀" data-region="中国" data-type="剧集" data-year="2025" data-genre="武侠,悬疑" data-tags="复仇 江湖 古龙风">
+                <a class="poster-link" href="./movie-0642.html" aria-label="天涯明月刀">
+                    <img src="./42.jpg" alt="天涯明月刀" loading="lazy">
+                    <span class="rank-badge">73</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0642.html">天涯明月刀</a></h3>
+                    <p class="movie-meta">中国 · 剧集 · 武侠,悬疑</p>
+                    <p class="movie-line">一身落魄的刀客傅红雪踏入边城,却发现他要杀的人早已死去,取而代之的是一个精巧到骇人的骗局。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="每个人都喜欢着某个人" data-region="印度" data-type="电影" data-year="2024" data-genre="爱情/喜剧" data-tags="婚礼 多线叙事 误会 宝莱坞">
+                <a class="poster-link" href="./movie-0754.html" aria-label="每个人都喜欢着某个人">
+                    <img src="./4.jpg" alt="每个人都喜欢着某个人" loading="lazy">
+                    <span class="rank-badge">74</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0754.html">每个人都喜欢着某个人</a></h3>
+                    <p class="movie-meta">印度 · 电影 · 爱情/喜剧</p>
+                    <p class="movie-line">一场盛大的印度婚礼上,宾客们互相暗恋、明恋、错恋,唯独新郎不爱新娘。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="女士忘记了甚么" data-region="中国香港" data-type="电影" data-year="2025" data-genre="剧情/家庭/悬疑" data-tags="失忆 母女关系 反转">
+                <a class="poster-link" href="./movie-1422.html" aria-label="女士忘记了甚么">
+                    <img src="./72.jpg" alt="女士忘记了甚么" loading="lazy">
+                    <span class="rank-badge">75</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1422.html">女士忘记了甚么</a></h3>
+                    <p class="movie-meta">中国香港 · 电影 · 剧情/家庭/悬疑</p>
+                    <p class="movie-line">患上罕见失忆症的母亲每天都会忘记女儿,但女儿却意外发现母亲的记忆藏着惊天秘密。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="愉悦拱门的就职典礼" data-region="法国" data-type="电影" data-year="2024" data-genre="喜剧,荒诞,政治" data-tags="讽刺 黑色幽默 选举 闹剧">
+                <a class="poster-link" href="./movie-1479.html" aria-label="愉悦拱门的就职典礼">
+                    <img src="./129.jpg" alt="愉悦拱门的就职典礼" loading="lazy">
+                    <span class="rank-badge">76</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1479.html">愉悦拱门的就职典礼</a></h3>
+                    <p class="movie-meta">法国 · 电影 · 喜剧,荒诞,政治</p>
+                    <p class="movie-line">一个从不上网的流浪汉被恶搞推举为市长候选人,结果他真的以高票当选了。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="天堂的车床" data-region="德国" data-type="电影" data-year="2026" data-genre="科幻/剧情/悬疑" data-tags="赛博朋克 记忆修改 工人阶级 阶级固化 车床隐喻">
+                <a class="poster-link" href="./movie-1841.html" aria-label="天堂的车床">
+                    <img src="./41.jpg" alt="天堂的车床" loading="lazy">
+                    <span class="rank-badge">77</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1841.html">天堂的车床</a></h3>
+                    <p class="movie-meta">德国 · 电影 · 科幻/剧情/悬疑</p>
+                    <p class="movie-line">在未来的“天堂工厂”,工人被改造成人肉车床,只有磨碎灵魂才能换取上天堂的积分。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="大地英豪" data-region="中国大陆" data-type="电影" data-year="2026" data-genre="历史,动作" data-tags="古代战争 冷兵器 忠义">
+                <a class="poster-link" href="./movie-1874.html" aria-label="大地英豪">
+                    <img src="./74.jpg" alt="大地英豪" loading="lazy">
+                    <span class="rank-badge">78</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1874.html">大地英豪</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 历史,动作</p>
+                    <p class="movie-line">北宋末年,一支民间义军为护送一块“天外陨铁”横穿敌占区,却不知它是改变文明进程的钥匙。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="千金傲游记" data-region="中国大陆" data-type="电影" data-year="2026" data-genre="喜剧,冒险,公路" data-tags="富家女变形记 荒诞 治愈">
+                <a class="poster-link" href="./movie-1922.html" aria-label="千金傲游记">
+                    <img src="./122.jpg" alt="千金傲游记" loading="lazy">
+                    <span class="rank-badge">79</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1922.html">千金傲游记</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 喜剧,冒险,公路</p>
+                    <p class="movie-line">娇生惯养的集团千金被扔进一场零元穷游生存挑战,唯一的伙伴是个不靠谱的背包客。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="无焰爱火" data-region="土耳其" data-type="电影" data-year="2025" data-genre="爱情/剧情" data-tags="宗教压迫 禁忌之恋 欧洲三大">
+                <a class="poster-link" href="./movie-0159.html" aria-label="无焰爱火">
+                    <img src="./9.jpg" alt="无焰爱火" loading="lazy">
+                    <span class="rank-badge">80</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0159.html">无焰爱火</a></h3>
+                    <p class="movie-meta">土耳其 · 电影 · 爱情/剧情</p>
+                    <p class="movie-line">伊斯坦布尔的保守街区,两个女人在葬礼上相遇,却点燃了一场没有火焰却烧毁一切的爱。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="窃影迷踪" data-region="中国大陆" data-type="电影" data-year="2024" data-genre="悬疑/犯罪" data-tags="监控 隐私 黑客 城市迷宫 反转">
+                <a class="poster-link" href="./movie-0406.html" aria-label="窃影迷踪">
+                    <img src="./106.jpg" alt="窃影迷踪" loading="lazy">
+                    <span class="rank-badge">81</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0406.html">窃影迷踪</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 悬疑/犯罪</p>
+                    <p class="movie-line">城市里所有人的监控画面被人打包出售,一个黑客发现买家竟然是他自己。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="蝙蝠侠:麻烦重重" data-region="美国" data-type="动画电影" data-year="2025" data-genre="喜剧/动作/动画" data-tags="恶搞 乐高风格 中年危机 管家侠">
+                <a class="poster-link" href="./movie-0485.html" aria-label="蝙蝠侠:麻烦重重">
+                    <img src="./35.jpg" alt="蝙蝠侠:麻烦重重" loading="lazy">
+                    <span class="rank-badge">82</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0485.html">蝙蝠侠:麻烦重重</a></h3>
+                    <p class="movie-meta">美国 · 动画电影 · 喜剧/动作/动画</p>
+                    <p class="movie-line">哥谭市所有反派同时退休养老,失业的蝙蝠侠只能去超市当保安抓偷尿布的小贼。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="鱿鱼游戏第二季" data-region="韩国" data-type="剧集" data-year="2025" data-genre="悬疑,惊悚,动作" data-tags="生存游戏 复仇 更大阴谋 国际玩家">
+                <a class="poster-link" href="./movie-0758.html" aria-label="鱿鱼游戏第二季">
+                    <img src="./8.jpg" alt="鱿鱼游戏第二季" loading="lazy">
+                    <span class="rank-badge">83</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0758.html">鱿鱼游戏第二季</a></h3>
+                    <p class="movie-meta">韩国 · 剧集 · 悬疑,惊悚,动作</p>
+                    <p class="movie-line">成奇勋放弃去美国,决定用那笔奖金组建一支地下军队,反向渗透并摧毁这个组织的老巢。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="一世之尊" data-region="中国" data-type="剧集" data-year="2026" data-genre="古装/武侠/权谋/奇幻" data-tags="穿越 江湖 朝堂 逆袭 系统">
+                <a class="poster-link" href="./movie-0904.html" aria-label="一世之尊">
+                    <img src="./4.jpg" alt="一世之尊" loading="lazy">
+                    <span class="rank-badge">84</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0904.html">一世之尊</a></h3>
+                    <p class="movie-meta">中国 · 剧集 · 古装/武侠/权谋/奇幻</p>
+                    <p class="movie-line">一个普通社畜穿越到武侠世界,却发现自己拿的是反派炮灰剧本,而系统只给了他一句提示:活下去。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="时代进行曲:在纳粹德国" data-region="德国" data-type="剧集" data-year="2025" data-genre="历史,战争,剧情" data-tags="二战 普通人 微观史 道德困境">
+                <a class="poster-link" href="./movie-1183.html" aria-label="时代进行曲:在纳粹德国">
+                    <img src="./133.jpg" alt="时代进行曲:在纳粹德国" loading="lazy">
+                    <span class="rank-badge">85</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1183.html">时代进行曲:在纳粹德国</a></h3>
+                    <p class="movie-meta">德国 · 剧集 · 历史,战争,剧情</p>
+                    <p class="movie-line">柏林一条街上的七户人家,从1933到1945年,用12年时间演绎了平庸之恶的诞生。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="功夫电影版" data-region="中国香港" data-type="电影" data-year="2026" data-genre="喜剧,动作" data-tags="戏中戏 致敬 龙套逆袭">
+                <a class="poster-link" href="./movie-1303.html" aria-label="功夫电影版">
+                    <img src="./103.jpg" alt="功夫电影版" loading="lazy">
+                    <span class="rank-badge">86</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1303.html">功夫电影版</a></h3>
+                    <p class="movie-meta">中国香港 · 电影 · 喜剧,动作</p>
+                    <p class="movie-line">一个跑龙套的替身演员在拍摄老式功夫片时,意外获得了剧本里的真正内力。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="心动倒计时" data-region="中国大陆" data-type="电影" data-year="2025" data-genre="爱情、奇幻" data-tags="时间循环 都市 抉择 命运">
+                <a class="poster-link" href="./movie-1431.html" aria-label="心动倒计时">
+                    <img src="./81.jpg" alt="心动倒计时" loading="lazy">
+                    <span class="rank-badge">87</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1431.html">心动倒计时</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 爱情、奇幻</p>
+                    <p class="movie-line">当心动的保质期只剩24小时,你是选择相忘江湖,还是奋不顾身?</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="此恨绵绵无绝期" data-region="韩国" data-type="电影" data-year="2024" data-genre="剧情/悬疑/惊悚" data-tags="复仇 母女 细思极恐">
+                <a class="poster-link" href="./movie-1441.html" aria-label="此恨绵绵无绝期">
+                    <img src="./91.jpg" alt="此恨绵绵无绝期" loading="lazy">
+                    <span class="rank-badge">88</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1441.html">此恨绵绵无绝期</a></h3>
+                    <p class="movie-meta">韩国 · 电影 · 剧情/悬疑/惊悚</p>
+                    <p class="movie-line">女儿失踪七年后突然回家,母亲发现她的指甲缝里,有自己当年埋尸的泥土。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="一切搞定" data-region="法国" data-type="电影" data-year="2025" data-genre="喜剧,犯罪" data-tags="笨贼 法式幽默 乌龙计划 盗窃">
+                <a class="poster-link" href="./movie-1528.html" aria-label="一切搞定">
+                    <img src="./28.jpg" alt="一切搞定" loading="lazy">
+                    <span class="rank-badge">89</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1528.html">一切搞定</a></h3>
+                    <p class="movie-meta">法国 · 电影 · 喜剧,犯罪</p>
+                    <p class="movie-line">两个中年失业的废柴决定去卢浮宫偷一幅画,他们制定了“完美计划”,然后每一步都在出错。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="亡命夜巴黎" data-region="法国/美国" data-type="电影" data-year="2025" data-genre="动作/惊悚" data-tags="出租车 一夜 阴谋 限时营救">
+                <a class="poster-link" href="./movie-1547.html" aria-label="亡命夜巴黎">
+                    <img src="./47.jpg" alt="亡命夜巴黎" loading="lazy">
+                    <span class="rank-badge">90</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1547.html">亡命夜巴黎</a></h3>
+                    <p class="movie-meta">法国/美国 · 电影 · 动作/惊悚</p>
+                    <p class="movie-line">一个美国游客在巴黎搭上一辆出租车,随后发现这辆车被装了炸弹,而他的女儿被关在后备箱里。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="重生男人" data-region="韩国" data-type="电影" data-year="2025" data-genre="科幻/动作" data-tags="克隆 记忆植入 复仇 阴谋 反转">
+                <a class="poster-link" href="./movie-1670.html" aria-label="重生男人">
+                    <img src="./20.jpg" alt="重生男人" loading="lazy">
+                    <span class="rank-badge">91</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1670.html">重生男人</a></h3>
+                    <p class="movie-meta">韩国 · 电影 · 科幻/动作</p>
+                    <p class="movie-line">一名被处决的死刑犯以克隆体身份重生,却发现自己的记忆被人动了手脚。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="尘与雪" data-region="中国大陆" data-type="剧集" data-year="2027" data-genre="悬疑、犯罪、剧情" data-tags="连环案 净化 雪乡 双雄 人性">
+                <a class="poster-link" href="./movie-1823.html" aria-label="尘与雪">
+                    <img src="./23.jpg" alt="尘与雪" loading="lazy">
+                    <span class="rank-badge">92</span>
+                    <span class="year-badge">2027</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1823.html">尘与雪</a></h3>
+                    <p class="movie-meta">中国大陆 · 剧集 · 悬疑、犯罪、剧情</p>
+                    <p class="movie-line">东北雪乡接连出现被“洗净”的死者,体内无血无脏,老刑警和新法医发现凶手在替天行道,而天是他们自己。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="举起手来!" data-region="中国大陆" data-type="电影" data-year="2025" data-genre="喜剧,战争,动作" data-tags="抗日神剧 夸张 爽片 黑色幽默">
+                <a class="poster-link" href="./movie-1921.html" aria-label="举起手来!">
+                    <img src="./121.jpg" alt="举起手来!" loading="lazy">
+                    <span class="rank-badge">93</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1921.html">举起手来!</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 喜剧,战争,动作</p>
+                    <p class="movie-line">一张藏宝图流入日军手中,地下党、乡村泼妇、傻子厨师和一只通人性的驴,组成了史上最不靠谱的夺宝联盟。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="二手搭档" data-region="中国大陆" data-type="电影" data-year="2025" data-genre="喜剧/动作" data-tags="废弃物品 环保 乌龙搭档">
+                <a class="poster-link" href="./movie-1940.html" aria-label="二手搭档">
+                    <img src="./140.jpg" alt="二手搭档" loading="lazy">
+                    <span class="rank-badge">94</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1940.html">二手搭档</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 喜剧/动作</p>
+                    <p class="movie-line">两个沉迷“捡破烂”的废品回收员,意外捡到一袋黑钱,从此开启了啼笑皆非的逃亡。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="外貌协会100" data-region="韩国" data-type="剧集" data-year="2024" data-genre="爱情,奇幻,喜剧" data-tags="整容 外貌焦虑 换脸 爽剧 社畜反击">
+                <a class="poster-link" href="./movie-0346.html" aria-label="外貌协会100">
+                    <img src="./46.jpg" alt="外貌协会100" loading="lazy">
+                    <span class="rank-badge">95</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0346.html">外貌协会100</a></h3>
+                    <p class="movie-meta">韩国 · 剧集 · 爱情,奇幻,喜剧</p>
+                    <p class="movie-line">一个被丑逼到自杀的女孩醒来后拥有了一张满分脸蛋,但有效期只有100天。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="爱丽丝或现实生活" data-region="阿根廷" data-type="电影" data-year="2024" data-genre="剧情/奇幻" data-tags="精神疾病 隐喻 女性主义 魔幻现实主义">
+                <a class="poster-link" href="./movie-0929.html" aria-label="爱丽丝或现实生活">
+                    <img src="./29.jpg" alt="爱丽丝或现实生活" loading="lazy">
+                    <span class="rank-badge">96</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0929.html">爱丽丝或现实生活</a></h3>
+                    <p class="movie-meta">阿根廷 · 电影 · 剧情/奇幻</p>
+                    <p class="movie-line">被诊断为妄想症的家庭主妇坚信,只要集齐七种特殊的泥土,就能找回失踪的女儿。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="跨越深海" data-region="日本" data-type="电影" data-year="2024" data-genre="剧情、家庭、灾难" data-tags="深海潜水 父子情 海啸 和解">
+                <a class="poster-link" href="./movie-1124.html" aria-label="跨越深海">
+                    <img src="./74.jpg" alt="跨越深海" loading="lazy">
+                    <span class="rank-badge">97</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1124.html">跨越深海</a></h3>
+                    <p class="movie-meta">日本 · 电影 · 剧情、家庭、灾难</p>
+                    <p class="movie-line">一对因海啸而失散的父子,一个是深海潜水员,一个是有恐惧症的男孩,他们相隔七千公里却互相听到对方的声音。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="我的主场队" data-region="中国大陆" data-type="剧集" data-year="2024" data-genre="青春/运动" data-tags="篮球 女子运动 校园逆袭">
+                <a class="poster-link" href="./movie-1357.html" aria-label="我的主场队">
+                    <img src="./7.jpg" alt="我的主场队" loading="lazy">
+                    <span class="rank-badge">98</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1357.html">我的主场队</a></h3>
+                    <p class="movie-meta">中国大陆 · 剧集 · 青春/运动</p>
+                    <p class="movie-line">一支由学霸、病娇、二次元组成的女子篮球队,唯一的战术手册是体育老师留下的“恋爱秘籍”。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="亚瑟家的没落" data-region="美国" data-type="电影" data-year="2026" data-genre="恐怖/心理" data-tags="爱伦·坡 哥特 诅咒 精神病 古宅">
+                <a class="poster-link" href="./movie-1417.html" aria-label="亚瑟家的没落">
+                    <img src="./67.jpg" alt="亚瑟家的没落" loading="lazy">
+                    <span class="rank-badge">99</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1417.html">亚瑟家的没落</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 恐怖/心理</p>
+                    <p class="movie-line">两姐妹回到荒废的家族古宅变卖遗产,却发现房子会随着她们的精神崩溃而自我吞噬。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="夜空之星" data-region="日本" data-type="剧集/第一季" data-year="2024" data-genre="音乐/青春" data-tags="乐队重生 失聪鼓手 校园祭">
+                <a class="poster-link" href="./movie-1466.html" aria-label="夜空之星">
+                    <img src="./116.jpg" alt="夜空之星" loading="lazy">
+                    <span class="rank-badge">100</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1466.html">夜空之星</a></h3>
+                    <p class="movie-meta">日本 · 剧集/第一季 · 音乐/青春</p>
+                    <p class="movie-line">一个即将失聪的天才鼓手,要在听觉完全消失前,指挥全校最差的乐队拿下比赛冠军。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="69式夏天" data-region="越南" data-type="电影" data-year="2026" data-genre="剧情,青春,情色" data-tags="学生 夏日 探索 禁忌 成长">
+                <a class="poster-link" href="./movie-1664.html" aria-label="69式夏天">
+                    <img src="./14.jpg" alt="69式夏天" loading="lazy">
+                    <span class="rank-badge">101</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1664.html">69式夏天</a></h3>
+                    <p class="movie-meta">越南 · 电影 · 剧情,青春,情色</p>
+                    <p class="movie-line">1999年夏天,六个越南高中生用一个破旧相机,记录下他们关于性与爱的懵懂冒险。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="世说新语 动态漫第二季" data-region="中国大陆" data-type="动态漫画" data-year="2025" data-genre="历史,搞笑" data-tags="魏晋 名士 成语典故 吐槽">
+                <a class="poster-link" href="./movie-1668.html" aria-label="世说新语 动态漫第二季">
+                    <img src="./18.jpg" alt="世说新语 动态漫第二季" loading="lazy">
+                    <span class="rank-badge">102</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1668.html">世说新语 动态漫第二季</a></h3>
+                    <p class="movie-meta">中国大陆 · 动态漫画 · 历史,搞笑</p>
+                    <p class="movie-line">竹林七贤、王羲之等魏晋名士集体“吐槽”上线,用现代梗解读古代“奇葩说”。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="三十极夜2:黑暗的日子" data-region="美国" data-type="电影" data-year="2024" data-genre="恐怖/惊悚" data-tags="吸血鬼 极夜 血腥 生存 续作">
+                <a class="poster-link" href="./movie-1802.html" aria-label="三十极夜2:黑暗的日子">
+                    <img src="./2.jpg" alt="三十极夜2:黑暗的日子" loading="lazy">
+                    <span class="rank-badge">103</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1802.html">三十极夜2:黑暗的日子</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 恐怖/惊悚</p>
+                    <p class="movie-line">上一次极夜她侥幸逃生,这一次吸血鬼女王亲临,且极夜将整整持续三个月。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="天高地厚" data-region="中国大陆" data-type="电影" data-year="2025" data-genre="剧情家庭" data-tags="西北 父子 教育 公路">
+                <a class="poster-link" href="./movie-1951.html" aria-label="天高地厚">
+                    <img src="./1.jpg" alt="天高地厚" loading="lazy">
+                    <span class="rank-badge">104</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1951.html">天高地厚</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 剧情家庭</p>
+                    <p class="movie-line">父亲用一辆破拖拉机,送儿子去四千公里外的高考考场。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="天堂的祝福" data-region="德国" data-type="电影" data-year="2025" data-genre="爱情,奇幻,喜剧" data-tags="天堂 丘比特 业务竞赛 温暖">
+                <a class="poster-link" href="./movie-1971.html" aria-label="天堂的祝福">
+                    <img src="./21.jpg" alt="天堂的祝福" loading="lazy">
+                    <span class="rank-badge">105</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1971.html">天堂的祝福</a></h3>
+                    <p class="movie-meta">德国 · 电影 · 爱情,奇幻,喜剧</p>
+                    <p class="movie-line">天堂“姻缘部”最差劲的业务员拉斐尔,为了不丢饭碗,不得不下凡去拆散一对“命中注定”的完美情侣,结果自己却陷了进去。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="钢炽之芯" data-region="美国" data-type="电影" data-year="2026" data-genre="科幻/动作/惊悚" data-tags="机甲 人工智能 意识上传 父女情 失控">
+                <a class="poster-link" href="./movie-0204.html" aria-label="钢炽之芯">
+                    <img src="./54.jpg" alt="钢炽之芯" loading="lazy">
+                    <span class="rank-badge">106</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0204.html">钢炽之芯</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 科幻/动作/惊悚</p>
+                    <p class="movie-line">顶尖机甲驾驶员的大脑被植入已故女儿的意识芯片,结果女儿在机甲里获得了永生,却失控了。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="只有爱能让我生存" data-region="日本" data-type="电影" data-year="2025" data-genre="爱情/剧情/社会" data-tags="躁郁症 便利店爱情 底层互助 生存美学">
+                <a class="poster-link" href="./movie-0323.html" aria-label="只有爱能让我生存">
+                    <img src="./23.jpg" alt="只有爱能让我生存" loading="lazy">
+                    <span class="rank-badge">107</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0323.html">只有爱能让我生存</a></h3>
+                    <p class="movie-meta">日本 · 电影 · 爱情/剧情/社会</p>
+                    <p class="movie-line">一个患有躁郁症的女孩和患有社交恐惧症的男孩,在同一家深夜便利店互相假装“正常人”。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="单恋" data-region="日本" data-type="剧集" data-year="2024" data-genre="悬疑、爱情、心理、社会" data-tags="性别认同 杀人案 大学同学 翻拍东野圭吾">
+                <a class="poster-link" href="./movie-0329.html" aria-label="单恋">
+                    <img src="./29.jpg" alt="单恋" loading="lazy">
+                    <span class="rank-badge">108</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0329.html">单恋</a></h3>
+                    <p class="movie-meta">日本 · 剧集 · 悬疑、爱情、心理、社会</p>
+                    <p class="movie-line">同学会上,昔日校花自称杀了人,并坦白自己内心其实是个男人。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="侠盗妖姬" data-region="中国香港" data-type="电影" data-year="2024" data-genre="动作犯罪" data-tags="女反派 高智商犯罪 飞车 复仇">
+                <a class="poster-link" href="./movie-0676.html" aria-label="侠盗妖姬">
+                    <img src="./76.jpg" alt="侠盗妖姬" loading="lazy">
+                    <span class="rank-badge">109</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0676.html">侠盗妖姬</a></h3>
+                    <p class="movie-meta">中国香港 · 电影 · 动作犯罪</p>
+                    <p class="movie-line">金盆洗手的传奇女贼,为了给替罪羊哥哥洗冤,不得不重出江湖盗取罪证。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="花生酱三明治" data-region="日本" data-type="剧集" data-year="2025" data-genre="美食/日常/治愈/职场" data-tags="上班族午餐 便当哲学 社畜疗愈 便利店美食">
+                <a class="poster-link" href="./movie-0862.html" aria-label="花生酱三明治">
+                    <img src="./112.jpg" alt="花生酱三明治" loading="lazy">
+                    <span class="rank-badge">110</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0862.html">花生酱三明治</a></h3>
+                    <p class="movie-meta">日本 · 剧集 · 美食/日常/治愈/职场</p>
+                    <p class="movie-line">一个便利店的过期花生酱三明治,连接了城市里四个孤独的夜班族。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="人间好汉" data-region="中国香港" data-type="电影" data-year="2025" data-genre="动作,剧情" data-tags="江湖 兄弟情 时代变迁 救赎">
+                <a class="poster-link" href="./movie-0897.html" aria-label="人间好汉">
+                    <img src="./147.jpg" alt="人间好汉" loading="lazy">
+                    <span class="rank-badge">111</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0897.html">人间好汉</a></h3>
+                    <p class="movie-meta">中国香港 · 电影 · 动作,剧情</p>
+                    <p class="movie-line">两个从小混迹油尖旺的兄弟,在1997前夜选择了不同道路,二十年后重逢,已成黑白两道巨头。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="牢狱鸳" data-region="美国" data-type="电影" data-year="2024" data-genre="犯罪,剧情" data-tags="监狱 复仇 兄弟情 黑帮 救赎">
+                <a class="poster-link" href="./movie-0907.html" aria-label="牢狱鸳">
+                    <img src="./7.jpg" alt="牢狱鸳" loading="lazy">
+                    <span class="rank-badge">112</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0907.html">牢狱鸳</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 犯罪,剧情</p>
+                    <p class="movie-line">在戒备最森严的联邦监狱里,一对曾经的结拜兄弟,一个要保护对方,一个要亲手杀了对方。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="僵尸小子" data-region="中国香港" data-type="电影" data-year="2024" data-genre="喜剧,恐怖" data-tags="僵尸喜剧 怀旧向 粤语原声">
+                <a class="poster-link" href="./movie-0941.html" aria-label="僵尸小子">
+                    <img src="./41.jpg" alt="僵尸小子" loading="lazy">
+                    <span class="rank-badge">113</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0941.html">僵尸小子</a></h3>
+                    <p class="movie-meta">中国香港 · 电影 · 喜剧,恐怖</p>
+                    <p class="movie-line">一个小男孩发现自家床底下躲着一只失忆的僵尸,他决定教它如何“变回人”。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="恋恋星辰" data-region="中国大陆" data-type="剧集" data-year="2024" data-genre="科幻爱情" data-tags="时间循环 天文学家 高概念甜宠 宿命感">
+                <a class="poster-link" href="./movie-1024.html" aria-label="恋恋星辰">
+                    <img src="./124.jpg" alt="恋恋星辰" loading="lazy">
+                    <span class="rank-badge">114</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1024.html">恋恋星辰</a></h3>
+                    <p class="movie-meta">中国大陆 · 剧集 · 科幻爱情</p>
+                    <p class="movie-line">天体物理系女博士发现自己不断在同一天醒来,而唯一不变的是那个陌生男人的身影。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="春归" data-region="中国大陆" data-type="电影" data-year="2024" data-genre="剧情/家庭" data-tags="返乡 和解 乡土 代际 治愈">
+                <a class="poster-link" href="./movie-1202.html" aria-label="春归">
+                    <img src="./2.jpg" alt="春归" loading="lazy">
+                    <span class="rank-badge">115</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1202.html">春归</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 剧情/家庭</p>
+                    <p class="movie-line">离乡二十年的建筑师因父亲病危返乡,却在老宅墙缝里发现了一叠从未寄出的家书。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="南极穿越" data-region="中国大陆" data-type="电影" data-year="2026" data-genre="冒险,灾难,科幻" data-tags="南极 极端生存 科考站 全球变暖 冰下异兽">
+                <a class="poster-link" href="./movie-1216.html" aria-label="南极穿越">
+                    <img src="./16.jpg" alt="南极穿越" loading="lazy">
+                    <span class="rank-badge">116</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1216.html">南极穿越</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 冒险,灾难,科幻</p>
+                    <p class="movie-line">南极科考队遭遇暴风雪坠入冰下巨洞,发现一个因全球变暖苏醒的远古生态系统。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="布杜落水遇救记" data-region="法国" data-type="电影" data-year="2024" data-genre="喜剧/剧情" data-tags="流浪汉 中产 讽刺 经典改编">
+                <a class="poster-link" href="./movie-1237.html" aria-label="布杜落水遇救记">
+                    <img src="./37.jpg" alt="布杜落水遇救记" loading="lazy">
+                    <span class="rank-badge">117</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1237.html">布杜落水遇救记</a></h3>
+                    <p class="movie-meta">法国 · 电影 · 喜剧/剧情</p>
+                    <p class="movie-line">一个善良但刻板的书商救了一个满嘴谎言的流浪汉,从此温馨小屋变成了荒诞剧场。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="第二名的逆袭" data-region="中国台湾" data-type="剧集" data-year="2024" data-genre="青春/校园" data-tags="BL 学霸 竞争 治愈 成长">
+                <a class="poster-link" href="./movie-1657.html" aria-label="第二名的逆袭">
+                    <img src="./7.jpg" alt="第二名的逆袭" loading="lazy">
+                    <span class="rank-badge">118</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1657.html">第二名的逆袭</a></h3>
+                    <p class="movie-meta">中国台湾 · 剧集 · 青春/校园</p>
+                    <p class="movie-line">永远考第二名的学霸决定“干掉”第一名,却在跟踪对方时发现自己已经爱上了他。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="花月" data-region="中国香港" data-type="电影" data-year="2025" data-genre="文艺/同性" data-tags="妓院 女同 民国 粤剧 禁忌">
+                <a class="poster-link" href="./movie-0051.html" aria-label="花月">
+                    <img src="./51.jpg" alt="花月" loading="lazy">
+                    <span class="rank-badge">119</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0051.html">花月</a></h3>
+                    <p class="movie-meta">中国香港 · 电影 · 文艺/同性</p>
+                    <p class="movie-line">1930 年香港石塘咀,头牌花魁爱上女保镖,而嫖客中有一位是她的未婚夫。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="甜甜圈之王" data-region="美国" data-type="电视剧" data-year="2026" data-genre="剧情,喜剧,美食" data-tags="烘焙 商战 小人物逆袭 黑色幽默 社区文化">
+                <a class="poster-link" href="./movie-0234.html" aria-label="甜甜圈之王">
+                    <img src="./84.jpg" alt="甜甜圈之王" loading="lazy">
+                    <span class="rank-badge">120</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0234.html">甜甜圈之王</a></h3>
+                    <p class="movie-meta">美国 · 电视剧 · 剧情,喜剧,美食</p>
+                    <p class="movie-line">为了对抗入驻社区的资本巨头甜甜圈连锁店,一家即将倒闭的家庭甜甜圈店的店主,决定去偷取对方的祖传秘方。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="幻乐森林" data-region="中国内地" data-type="电影" data-year="2024" data-genre="动画/奇幻" data-tags="音乐治愈 森林冒险 环保 全年龄">
+                <a class="poster-link" href="./movie-0664.html" aria-label="幻乐森林">
+                    <img src="./64.jpg" alt="幻乐森林" loading="lazy">
+                    <span class="rank-badge">121</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0664.html">幻乐森林</a></h3>
+                    <p class="movie-meta">中国内地 · 电影 · 动画/奇幻</p>
+                    <p class="movie-line">小女孩误入一片会“唱歌”的森林,只要吹响树叶,就能让枯萎的树木复活。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="吊死诡" data-region="台湾" data-type="电影" data-year="2025" data-genre="恐怖/民俗" data-tags="都市传说 校园 诅咒">
+                <a class="poster-link" href="./movie-0706.html" aria-label="吊死诡">
+                    <img src="./106.jpg" alt="吊死诡" loading="lazy">
+                    <span class="rank-badge">122</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0706.html">吊死诡</a></h3>
+                    <p class="movie-meta">台湾 · 电影 · 恐怖/民俗</p>
+                    <p class="movie-line">一群学生无聊玩“吊死鬼”招魂游戏,第二天发现镜子里的人全部上吊了。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="约瑟夫·钱伯斯的正直" data-region="美国" data-type="电影" data-year="2027" data-genre="剧情,传记,历史" data-tags="种族歧视 司法正义 平民英雄 真人改编">
+                <a class="poster-link" href="./movie-0891.html" aria-label="约瑟夫·钱伯斯的正直">
+                    <img src="./141.jpg" alt="约瑟夫·钱伯斯的正直" loading="lazy">
+                    <span class="rank-badge">123</span>
+                    <span class="year-badge">2027</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0891.html">约瑟夫·钱伯斯的正直</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 剧情,传记,历史</p>
+                    <p class="movie-line">1920年代,一个黑人佃农为被诬告强奸的白人邻居挺身作证,赌上了全家性命。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="小鱼" data-region="中国台湾" data-type="电影" data-year="2025" data-genre="动画,家庭" data-tags="海洋 自闭症 亲情 治愈">
+                <a class="poster-link" href="./movie-1085.html" aria-label="小鱼">
+                    <img src="./35.jpg" alt="小鱼" loading="lazy">
+                    <span class="rank-badge">124</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1085.html">小鱼</a></h3>
+                    <p class="movie-meta">中国台湾 · 电影 · 动画,家庭</p>
+                    <p class="movie-line">一个患有自闭症的小女孩在退潮后的 tide pool 里遇到了一条会说话的小丑鱼,它们成了彼此唯一的朋友。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="在警局!" data-region="法国" data-type="电影" data-year="2024" data-genre="喜剧/悬疑" data-tags="荒诞 话痨 黑色幽默 密闭空间">
+                <a class="poster-link" href="./movie-0016.html" aria-label="在警局!">
+                    <img src="./16.jpg" alt="在警局!" loading="lazy">
+                    <span class="rank-badge">125</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0016.html">在警局!</a></h3>
+                    <p class="movie-meta">法国 · 电影 · 喜剧/悬疑</p>
+                    <p class="movie-line">一个雨夜,五名互不相识的人被叫到警局,每个人都声称自己是真正的侦探。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="死亡直播" data-region="韩国" data-type="电影" data-year="2026" data-genre="惊悚,悬疑" data-tags="直播杀人 网络暴民 社会讽刺 密室逃脱 极限反转">
+                <a class="poster-link" href="./movie-0058.html" aria-label="死亡直播">
+                    <img src="./58.jpg" alt="死亡直播" loading="lazy">
+                    <span class="rank-badge">126</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0058.html">死亡直播</a></h3>
+                    <p class="movie-meta">韩国 · 电影 · 惊悚,悬疑</p>
+                    <p class="movie-line">一名过气女主播被神秘力量困在直播间,必须在倒计时结束前获得10万点赞,否则房间将释放毒气。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="重生丫头狠狠爱" data-region="中国大陆" data-type="剧集" data-year="2027" data-genre="古装/爱情" data-tags="重生宅斗 复仇虐渣 甜宠逆袭">
+                <a class="poster-link" href="./movie-0243.html" aria-label="重生丫头狠狠爱">
+                    <img src="./93.jpg" alt="重生丫头狠狠爱" loading="lazy">
+                    <span class="rank-badge">127</span>
+                    <span class="year-badge">2027</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0243.html">重生丫头狠狠爱</a></h3>
+                    <p class="movie-meta">中国大陆 · 剧集 · 古装/爱情</p>
+                    <p class="movie-line">前世被夫君与庶妹联手害死的侯府嫡女,重生回到八岁,她发誓要让仇人血债血偿。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="读或死" data-region="日本" data-type="动画剧集" data-year="2026" data-genre="科幻、冒险、悬疑" data-tags="书籍超能力 反乌托邦 图书馆战争 作家主角">
+                <a class="poster-link" href="./movie-0359.html" aria-label="读或死">
+                    <img src="./59.jpg" alt="读或死" loading="lazy">
+                    <span class="rank-badge">128</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0359.html">读或死</a></h3>
+                    <p class="movie-meta">日本 · 动画剧集 · 科幻、冒险、悬疑</p>
+                    <p class="movie-line">一名拥有用书本操控纸张战斗能力的穷困作家,被神秘组织雇佣去盗取一本能改写现实的禁书。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="左轮右你" data-region="香港" data-type="电影" data-year="2025" data-genre="动作、悬疑、双雄" data-tags="左轮手枪 镜像身份 记忆交换 黑吃黑 雨夜枪战">
+                <a class="poster-link" href="./movie-0436.html" aria-label="左轮右你">
+                    <img src="./136.jpg" alt="左轮右你" loading="lazy">
+                    <span class="rank-badge">129</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0436.html">左轮右你</a></h3>
+                    <p class="movie-meta">香港 · 电影 · 动作、悬疑、双雄</p>
+                    <p class="movie-line">两颗被互换的子弹,让一名杀手与一名警察在脑中共享了对方的记忆与杀意。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="剪辑人生" data-region="法国" data-type="电影" data-year="2024" data-genre="剧情,奇幻" data-tags="人生回顾 时光剪辑 存在主义">
+                <a class="poster-link" href="./movie-0703.html" aria-label="剪辑人生">
+                    <img src="./103.jpg" alt="剪辑人生" loading="lazy">
+                    <span class="rank-badge">130</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0703.html">剪辑人生</a></h3>
+                    <p class="movie-meta">法国 · 电影 · 剧情,奇幻</p>
+                    <p class="movie-line">一位濒死的剪辑师发现自己可以重新剪辑一生的记忆画面,但他每删掉一段痛苦,就失去了相应的成长。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="姣妹日记" data-region="中国香港" data-type="剧集" data-year="2024" data-genre="剧情/女性" data-tags="性工作者 日记体 香港 生存">
+                <a class="poster-link" href="./movie-0810.html" aria-label="姣妹日记">
+                    <img src="./60.jpg" alt="姣妹日记" loading="lazy">
+                    <span class="rank-badge">131</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0810.html">姣妹日记</a></h3>
+                    <p class="movie-meta">中国香港 · 剧集 · 剧情/女性</p>
+                    <p class="movie-line">一个自称“姣妹”的性工作者,用手机备忘录写下了旺角红灯区最后的十年。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="邻家女孩" data-region="美国" data-type="电影" data-year="2026" data-genre="惊悚/悬疑/青春" data-tags="病娇 跟踪 反转 寄宿家庭 心理战">
+                <a class="poster-link" href="./movie-1218.html" aria-label="邻家女孩">
+                    <img src="./18.jpg" alt="邻家女孩" loading="lazy">
+                    <span class="rank-badge">132</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1218.html">邻家女孩</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 惊悚/悬疑/青春</p>
+                    <p class="movie-line">家里来了一位完美的交换生,温柔乖巧,但自从她住进来后,邻居们开始一个接一个地意外身亡。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="状王宋世杰粤语" data-region="中国香港" data-type="剧集" data-year="2024" data-genre="古装" data-tags="律政 喜剧 悬疑 方言 智斗">
+                <a class="poster-link" href="./movie-1368.html" aria-label="状王宋世杰粤语">
+                    <img src="./18.jpg" alt="状王宋世杰粤语" loading="lazy">
+                    <span class="rank-badge">133</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1368.html">状王宋世杰粤语</a></h3>
+                    <p class="movie-meta">中国香港 · 剧集 · 古装</p>
+                    <p class="movie-line">清末广东第一状师宋世杰遇上一桩无尸案,死者竟是当朝提督之子,而他唯一的证人是只鹦鹉。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="激情伴侣" data-region="韩国" data-type="电影" data-year="2026" data-genre="爱情/悬疑/剧情" data-tags="婚姻阴谋 身份疑云 危险关系">
+                <a class="poster-link" href="./movie-1383.html" aria-label="激情伴侣">
+                    <img src="./33.jpg" alt="激情伴侣" loading="lazy">
+                    <span class="rank-badge">134</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1383.html">激情伴侣</a></h3>
+                    <p class="movie-meta">韩国 · 电影 · 爱情/悬疑/剧情</p>
+                    <p class="movie-line">一对完美的企业家夫妇,妻子意外身亡后,一个与妻子一模一样的女人出现,带来了谎言与致命杀机。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="嗜谎之神" data-region="美国" data-type="电影" data-year="2026" data-genre="奇幻/悬疑/惊悚" data-tags="反套路 契约 谎言检测 道德困境 黑色电影">
+                <a class="poster-link" href="./movie-1416.html" aria-label="嗜谎之神">
+                    <img src="./66.jpg" alt="嗜谎之神" loading="lazy">
+                    <span class="rank-badge">135</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1416.html">嗜谎之神</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 奇幻/悬疑/惊悚</p>
+                    <p class="movie-line">落魄律师发现契约神只吞噬谎言,于是他故意说真话,把神逼疯了。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="牛郎织女" data-region="中国大陆" data-type="电影" data-year="2025" data-genre="奇幻,爱情,古装" data-tags="神话 新编 仙女 科幻元素 星际">
+                <a class="poster-link" href="./movie-1588.html" aria-label="牛郎织女">
+                    <img src="./88.jpg" alt="牛郎织女" loading="lazy">
+                    <span class="rank-badge">136</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1588.html">牛郎织女</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 奇幻,爱情,古装</p>
+                    <p class="movie-line">新编:牛郎不是偷衣服的穷小子,而是被银河系通缉的星际流浪者,织女则是派来追杀他的仙女座执法官。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="校园丑闻事件簿" data-region="韩国" data-type="剧集" data-year="2025" data-genre="悬疑/剧情" data-tags="校园霸凌 暗黑复仇 记者 阶层">
+                <a class="poster-link" href="./movie-1597.html" aria-label="校园丑闻事件簿">
+                    <img src="./97.jpg" alt="校园丑闻事件簿" loading="lazy">
+                    <span class="rank-badge">137</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1597.html">校园丑闻事件簿</a></h3>
+                    <p class="movie-meta">韩国 · 剧集 · 悬疑/剧情</p>
+                    <p class="movie-line">一位落魄的调查记者伪装成高中老师,暗中记录校园里由富二代引发的连环丑闻,却发现自己女儿也是受害者之一。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="西安事变" data-region="中国大陆" data-type="电视剧" data-year="2025" data-genre="历史,悬疑" data-tags="时间循环 抗战 抉择 平行时空">
+                <a class="poster-link" href="./movie-0079.html" aria-label="西安事变">
+                    <img src="./79.jpg" alt="西安事变" loading="lazy">
+                    <span class="rank-badge">138</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0079.html">西安事变</a></h3>
+                    <p class="movie-meta">中国大陆 · 电视剧 · 历史,悬疑</p>
+                    <p class="movie-line">一名现代历史学者意外穿越到1936年的西安,却发现每一次试图改变历史,都会让局势走向更深的迷雾。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="季节风" data-region="中国台湾" data-type="电影" data-year="2024" data-genre="剧情/同性" data-tags="乡镇少年 青春告别 季风隐喻 身份认同">
+                <a class="poster-link" href="./movie-0235.html" aria-label="季节风">
+                    <img src="./85.jpg" alt="季节风" loading="lazy">
+                    <span class="rank-badge">139</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0235.html">季节风</a></h3>
+                    <p class="movie-meta">中国台湾 · 电影 · 剧情/同性</p>
+                    <p class="movie-line">每年十月东北季风起时,澎湖少年阿风都会去海边等一艘永远不会来的船,直到那个来自高雄的转学生问他:你在等谁?</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="帝企鹅日记" data-region="法国" data-type="电影" data-year="2025" data-genre="纪录片、家庭、冒险" data-tags="南极 企鹅 生存 亲情">
+                <a class="poster-link" href="./movie-0462.html" aria-label="帝企鹅日记">
+                    <img src="./12.jpg" alt="帝企鹅日记" loading="lazy">
+                    <span class="rank-badge">140</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0462.html">帝企鹅日记</a></h3>
+                    <p class="movie-meta">法国 · 电影 · 纪录片、家庭、冒险</p>
+                    <p class="movie-line">一只失去伴侣的帝企鹅妈妈,独自穿越南极暴风雪,只为给未出世的孩子找食物。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="囚徒" data-region="中国大陆" data-type="电影" data-year="2025" data-genre="犯罪,剧情" data-tags="越狱 冤案 追凶">
+                <a class="poster-link" href="./movie-0482.html" aria-label="囚徒">
+                    <img src="./32.jpg" alt="囚徒" loading="lazy">
+                    <span class="rank-badge">141</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0482.html">囚徒</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 犯罪,剧情</p>
+                    <p class="movie-line">蒙冤入狱20年的前刑警,出狱后发现自己当年的办案搭档就是真凶。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="血色蝗灾" data-region="法国/比利时" data-type="电影" data-year="2025" data-genre="恐怖,灾难,剧情" data-tags="生态恐怖 返乡 家庭创伤 渐进式恐惧">
+                <a class="poster-link" href="./movie-0491.html" aria-label="血色蝗灾">
+                    <img src="./41.jpg" alt="血色蝗灾" loading="lazy">
+                    <span class="rank-badge">142</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0491.html">血色蝗灾</a></h3>
+                    <p class="movie-meta">法国/比利时 · 电影 · 恐怖,灾难,剧情</p>
+                    <p class="movie-line">一位女农学家为了挽救父亲的农场,研发出一种超级杀虫剂,却意外引发了嗜血的基因突变蝗灾。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="隐身的名字" data-region="日本" data-type="剧集" data-year="2026" data-genre="悬疑/奇幻/社会" data-tags="姓名诅咒 自我认同 都市传说">
+                <a class="poster-link" href="./movie-0523.html" aria-label="隐身的名字">
+                    <img src="./73.jpg" alt="隐身的名字" loading="lazy">
+                    <span class="rank-badge">143</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0523.html">隐身的名字</a></h3>
+                    <p class="movie-meta">日本 · 剧集 · 悬疑/奇幻/社会</p>
+                    <p class="movie-line">一家“姓名回收店”宣称可以帮人消除名字,但被消除名字的人会从所有活人的记忆中消失。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="我的百事通男友洪班长" data-region="韩国" data-type="剧集" data-year="2024" data-genre="爱情/喜剧/生活" data-tags="罗曼史 邻里 治愈 万能男友 轻喜">
+                <a class="poster-link" href="./movie-0554.html" aria-label="我的百事通男友洪班长">
+                    <img src="./104.jpg" alt="我的百事通男友洪班长" loading="lazy">
+                    <span class="rank-badge">144</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0554.html">我的百事通男友洪班长</a></h3>
+                    <p class="movie-meta">韩国 · 剧集 · 爱情/喜剧/生活</p>
+                    <p class="movie-line">小区物业新来的洪班长什么都会修,唯独修不好他和楼下女房客的关系。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="泰国大象医院" data-region="泰国" data-type="剧集" data-year="2025" data-genre="剧情,治愈" data-tags="动物 医疗 宗教 人文">
+                <a class="poster-link" href="./movie-0824.html" aria-label="泰国大象医院">
+                    <img src="./74.jpg" alt="泰国大象医院" loading="lazy">
+                    <span class="rank-badge">145</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0824.html">泰国大象医院</a></h3>
+                    <p class="movie-meta">泰国 · 剧集 · 剧情,治愈</p>
+                    <p class="movie-line">世界上唯一一家大象医院里,人类医生和象夫们,用草药和信仰治愈每一头受伤的巨兽。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="纽约侠客行" data-region="美国" data-type="电视剧" data-year="2025" data-genre="动作/犯罪/喜剧" data-tags="唐人街 外卖郎 超级英雄 接地气 群像">
+                <a class="poster-link" href="./movie-1157.html" aria-label="纽约侠客行">
+                    <img src="./107.jpg" alt="纽约侠客行" loading="lazy">
+                    <span class="rank-badge">146</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1157.html">纽约侠客行</a></h3>
+                    <p class="movie-meta">美国 · 电视剧 · 动作/犯罪/喜剧</p>
+                    <p class="movie-line">纽约唐人街的五名外卖郎,穿上特制外卖服,化身“电驴侠”,专治街头恶霸。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="诡心墨" data-region="中国大陆" data-type="电影" data-year="2025" data-genre="悬疑,古装,惊悚" data-tags="科举 制墨 心理操控 连环案">
+                <a class="poster-link" href="./movie-1166.html" aria-label="诡心墨">
+                    <img src="./116.jpg" alt="诡心墨" loading="lazy">
+                    <span class="rank-badge">147</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1166.html">诡心墨</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 悬疑,古装,惊悚</p>
+                    <p class="movie-line">永乐年间,江南贡院接连有考生在考场上离奇发疯,唯一线索是他们试卷上散发异香的墨迹。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="真实一瞬间" data-region="日本" data-type="电影" data-year="2024" data-genre="剧情" data-tags="摄影 记忆 家庭秘密 戛纳系">
+                <a class="poster-link" href="./movie-1433.html" aria-label="真实一瞬间">
+                    <img src="./83.jpg" alt="真实一瞬间" loading="lazy">
+                    <span class="rank-badge">148</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1433.html">真实一瞬间</a></h3>
+                    <p class="movie-meta">日本 · 电影 · 剧情</p>
+                    <p class="movie-line">一张旧底片洗出后,他发现去世的父亲可能还活着。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="保持站立" data-region="法国" data-type="电影" data-year="2025" data-genre="剧情/伦理" data-tags="法式荒诞 人性实验 政治隐喻">
+                <a class="poster-link" href="./movie-1496.html" aria-label="保持站立">
+                    <img src="./146.jpg" alt="保持站立" loading="lazy">
+                    <span class="rank-badge">149</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1496.html">保持站立</a></h3>
+                    <p class="movie-meta">法国 · 电影 · 剧情/伦理</p>
+                    <p class="movie-line">一位信奉“永远不跪”的哲学教授被绑架后,发现绑匪要求他在24小时内主动跪下一次。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="绝地救援" data-region="美国" data-type="电影" data-year="2024" data-genre="科幻/灾难" data-tags="火星 单人求生 倒计时 技术流 集体营救">
+                <a class="poster-link" href="./movie-1624.html" aria-label="绝地救援">
+                    <img src="./124.jpg" alt="绝地救援" loading="lazy">
+                    <span class="rank-badge">150</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1624.html">绝地救援</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 科幻/灾难</p>
+                    <p class="movie-line">火星基地爆炸后,一名宇航员被判定死亡,三天后地球收到了他发来的摩斯密码。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="黑神话悟空" data-region="中国大陆" data-type="电影" data-year="2026" data-genre="奇幻,动作,暗黑" data-tags="封神宇宙 反英雄 视觉奇观 颠覆神话">
+                <a class="poster-link" href="./movie-1677.html" aria-label="黑神话悟空">
+                    <img src="./27.jpg" alt="黑神话悟空" loading="lazy">
+                    <span class="rank-badge">151</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1677.html">黑神话悟空</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 奇幻,动作,暗黑</p>
+                    <p class="movie-line">取经成功后,孙悟空被封为斗战胜佛,却发现自己失去了所有记忆,而真正的悟空还被压在五行山下。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="起诉教宗" data-region="意大利/法国" data-type="电影" data-year="2024" data-genre="剧情/法律" data-tags="宗教法庭 历史改编 信仰危机 辩论 沉默">
+                <a class="poster-link" href="./movie-1994.html" aria-label="起诉教宗">
+                    <img src="./44.jpg" alt="起诉教宗" loading="lazy">
+                    <span class="rank-badge">152</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1994.html">起诉教宗</a></h3>
+                    <p class="movie-meta">意大利/法国 · 电影 · 剧情/法律</p>
+                    <p class="movie-line">二战后,一名犹太律师在罗马法庭上起诉庇护十二世,指控他在大屠杀期间保持沉默。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="圣海伦火山爆发" data-region="美国" data-type="电影" data-year="2024" data-genre="灾难/传记" data-tags="真实事件改编 火山学 固执 牺牲">
+                <a class="poster-link" href="./movie-0142.html" aria-label="圣海伦火山爆发">
+                    <img src="./142.jpg" alt="圣海伦火山爆发" loading="lazy">
+                    <span class="rank-badge">153</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0142.html">圣海伦火山爆发</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 灾难/传记</p>
+                    <p class="movie-line">1980年火山爆发前,固执的地质学家死守观测站,却发现自己的数据一直被政府压着不准发布。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="再见少女团" data-region="日本" data-type="剧集" data-year="2026" data-genre="剧情、音乐" data-tags="偶像 解散 成长 纪录片风格 友情">
+                <a class="poster-link" href="./movie-0201.html" aria-label="再见少女团">
+                    <img src="./51.jpg" alt="再见少女团" loading="lazy">
+                    <span class="rank-badge">154</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0201.html">再见少女团</a></h3>
+                    <p class="movie-meta">日本 · 剧集 · 剧情、音乐</p>
+                    <p class="movie-line">一个地下女团宣布解散,在最后30天里,成员们开始互相揭发当年的霸凌内幕。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="黄飞鸿之狮魂觉醒" data-region="中国大陆" data-type="电影" data-year="2024" data-genre="动作,武侠" data-tags="舞狮 少年 清末 民族尊严 师徒">
+                <a class="poster-link" href="./movie-0222.html" aria-label="黄飞鸿之狮魂觉醒">
+                    <img src="./72.jpg" alt="黄飞鸿之狮魂觉醒" loading="lazy">
+                    <span class="rank-badge">155</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0222.html">黄飞鸿之狮魂觉醒</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 动作,武侠</p>
+                    <p class="movie-line">1870年代,少年黄飞鸿必须在三个月内学会“失传半式”醒狮步,以挽救被踢馆的武馆。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="好心放开我" data-region="中国大陆" data-type="电影" data-year="2024" data-genre="悬疑/爱情" data-tags="心理博弈 病娇 反转 都市">
+                <a class="poster-link" href="./movie-0230.html" aria-label="好心放开我">
+                    <img src="./80.jpg" alt="好心放开我" loading="lazy">
+                    <span class="rank-badge">156</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0230.html">好心放开我</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 悬疑/爱情</p>
+                    <p class="movie-line">一场车祸后失忆的她发现身边所有人都想控制自己,唯独那个绑匪对她说:好心放开我。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="敌对边境" data-region="墨西哥/美国" data-type="电影" data-year="2024" data-genre="惊悚/西部" data-tags="美墨边境 贩毒集团 孤胆英雄">
+                <a class="poster-link" href="./movie-0348.html" aria-label="敌对边境">
+                    <img src="./48.jpg" alt="敌对边境" loading="lazy">
+                    <span class="rank-badge">157</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0348.html">敌对边境</a></h3>
+                    <p class="movie-meta">墨西哥/美国 · 电影 · 惊悚/西部</p>
+                    <p class="movie-line">为了找回被贩毒集团掳走的女儿,一位平凡的美国农民不得不穿越整条美墨边境线。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="婆婆和妈妈升级版" data-region="中国" data-type="综艺" data-year="2025" data-genre="家庭真人秀" data-tags="代际 冲突 观察室">
+                <a class="poster-link" href="./movie-0451.html" aria-label="婆婆和妈妈升级版">
+                    <img src="./1.jpg" alt="婆婆和妈妈升级版" loading="lazy">
+                    <span class="rank-badge">158</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0451.html">婆婆和妈妈升级版</a></h3>
+                    <p class="movie-meta">中国 · 综艺 · 家庭真人秀</p>
+                    <p class="movie-line">这一季,婆婆和妈妈互换家庭,女儿陪婆婆住,儿媳陪妈妈住。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="第四楼" data-region="泰国" data-type="电影" data-year="2024" data-genre="恐怖,悬疑" data-tags="公寓 轮回 邻居 细思极恐">
+                <a class="poster-link" href="./movie-0574.html" aria-label="第四楼">
+                    <img src="./124.jpg" alt="第四楼" loading="lazy">
+                    <span class="rank-badge">159</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0574.html">第四楼</a></h3>
+                    <p class="movie-meta">泰国 · 电影 · 恐怖,悬疑</p>
+                    <p class="movie-line">曼谷一栋旧公寓的四楼,每晚同一时间都会传来一模一样的哭声。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="嘻嘻嘻嘻吸血鬼" data-region="日本" data-type="TV剧集" data-year="2024" data-genre="喜剧,奇幻" data-tags="吸血鬼 搞笑 同居 上班族 反差萌">
+                <a class="poster-link" href="./movie-0673.html" aria-label="嘻嘻嘻嘻吸血鬼">
+                    <img src="./73.jpg" alt="嘻嘻嘻嘻吸血鬼" loading="lazy">
+                    <span class="rank-badge">160</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0673.html">嘻嘻嘻嘻吸血鬼</a></h3>
+                    <p class="movie-meta">日本 · TV剧集 · 喜剧,奇幻</p>
+                    <p class="movie-line">活了500年的吸血鬼伯爵转生到现代东京,成了一个社畜,为了喝到一口纯血,他必须......讨好他的女上司。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="捍卫雅各布" data-region="美国" data-type="剧集" data-year="2024" data-genre="犯罪,悬疑,剧情" data-tags="律政 家庭伦理 校园谋杀 反转">
+                <a class="poster-link" href="./movie-0721.html" aria-label="捍卫雅各布">
+                    <img src="./121.jpg" alt="捍卫雅各布" loading="lazy">
+                    <span class="rank-badge">161</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0721.html">捍卫雅各布</a></h3>
+                    <p class="movie-meta">美国 · 剧集 · 犯罪,悬疑,剧情</p>
+                    <p class="movie-line">小镇模范检察官的儿子被指控谋杀同学,他在为儿子辩护时,发现真正的凶手可能是一家人。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="没有被炉的家" data-region="日本" data-type="电视剧" data-year="2025" data-genre="家庭" data-tags="家庭群像 冬日 代际沟通 治愈">
+                <a class="poster-link" href="./movie-1129.html" aria-label="没有被炉的家">
+                    <img src="./79.jpg" alt="没有被炉的家" loading="lazy">
+                    <span class="rank-badge">162</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1129.html">没有被炉的家</a></h3>
+                    <p class="movie-meta">日本 · 电视剧 · 家庭</p>
+                    <p class="movie-line">一个没有被炉的四世同堂之家,每个家庭成员都在用自己的方式抵御寒冷,也抵御彼此之间的疏离。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="雪宝的从前从前" data-region="美国" data-type="动画短片" data-year="2024" data-genre="奇幻/家庭" data-tags="雪人 回忆 魔法 冬日 治愈">
+                <a class="poster-link" href="./movie-1372.html" aria-label="雪宝的从前从前">
+                    <img src="./22.jpg" alt="雪宝的从前从前" loading="lazy">
+                    <span class="rank-badge">163</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1372.html">雪宝的从前从前</a></h3>
+                    <p class="movie-meta">美国 · 动画短片 · 奇幻/家庭</p>
+                    <p class="movie-line">雪宝在火炉边向一位迷路的小孩讲述自己诞生前那场不为人知的初雪魔法。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="女子公寓" data-region="中国大陆" data-type="电视剧" data-year="2026" data-genre="悬疑,都市,女性" data-tags="合租 偷窥 失踪案">
+                <a class="poster-link" href="./movie-1579.html" aria-label="女子公寓">
+                    <img src="./79.jpg" alt="女子公寓" loading="lazy">
+                    <span class="rank-badge">164</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1579.html">女子公寓</a></h3>
+                    <p class="movie-meta">中国大陆 · 电视剧 · 悬疑,都市,女性</p>
+                    <p class="movie-line">五个女孩合租一栋老公寓,某天她们发现,公寓的墙壁里藏着上一位租客的日记,记录了她被杀害的真相。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="你要幸福" data-region="中国大陆" data-type="电影" data-year="2025" data-genre="喜剧,爱情" data-tags="婚礼 前任 闹剧">
+                <a class="poster-link" href="./movie-1757.html" aria-label="你要幸福">
+                    <img src="./107.jpg" alt="你要幸福" loading="lazy">
+                    <span class="rank-badge">165</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1757.html">你要幸福</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 喜剧,爱情</p>
+                    <p class="movie-line">史上最混乱的婚礼:新郎的前女友组队来抢婚,新娘的前男友是婚礼策划师。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="舞林大会" data-region="中国大陆" data-type="电影" data-year="2024" data-genre="歌舞,剧情" data-tags="街舞 逆袭 小人物">
+                <a class="poster-link" href="./movie-0098.html" aria-label="舞林大会">
+                    <img src="./98.jpg" alt="舞林大会" loading="lazy">
+                    <span class="rank-badge">166</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0098.html">舞林大会</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 歌舞,剧情</p>
+                    <p class="movie-line">为了保住即将倒闭的社区舞房,一群广场舞大妈和街舞少年决定联手参加全国大赛。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="机械娇娃" data-region="日本" data-type="剧集" data-year="2025" data-genre="科幻,喜剧,爱情" data-tags="仿生人 同居 搞笑日常">
+                <a class="poster-link" href="./movie-0216.html" aria-label="机械娇娃">
+                    <img src="./66.jpg" alt="机械娇娃" loading="lazy">
+                    <span class="rank-badge">167</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0216.html">机械娇娃</a></h3>
+                    <p class="movie-meta">日本 · 剧集 · 科幻,喜剧,爱情</p>
+                    <p class="movie-line">废柴程序员网购最新女友机器人,到手后发现是个武力值爆表的战斗型号。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="匠心闪耀" data-region="中国大陆" data-type="综艺/纪录片" data-year="2024" data-genre="纪录/真人秀" data-tags="工匠 手工艺 传承 文化">
+                <a class="poster-link" href="./movie-0427.html" aria-label="匠心闪耀">
+                    <img src="./127.jpg" alt="匠心闪耀" loading="lazy">
+                    <span class="rank-badge">168</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0427.html">匠心闪耀</a></h3>
+                    <p class="movie-meta">中国大陆 · 综艺/纪录片 · 纪录/真人秀</p>
+                    <p class="movie-line">一档探访顶级工匠的纪实节目,记录他们如何用巧手和匠心,让即将失传的技艺在现代社会重获新生。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="旅馆春光" data-region="日本" data-type="电影" data-year="2025" data-genre="剧情,爱情,情色" data-tags="爱情旅馆 各色房客 人生百态 单元剧 治愈系情欲">
+                <a class="poster-link" href="./movie-0883.html" aria-label="旅馆春光">
+                    <img src="./133.jpg" alt="旅馆春光" loading="lazy">
+                    <span class="rank-badge">169</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0883.html">旅馆春光</a></h3>
+                    <p class="movie-meta">日本 · 电影 · 剧情,爱情,情色</p>
+                    <p class="movie-line">一家开在海边的破旧爱情旅馆,每天都有不同的人来开房,每个房间都在上演不同的秘密与和解。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="血河2024" data-region="美国" data-type="电影" data-year="2024" data-genre="动作/科幻/惊悚" data-tags="末世 生化危机 硬核动作 女性主角">
+                <a class="poster-link" href="./movie-0917.html" aria-label="血河2024">
+                    <img src="./17.jpg" alt="血河2024" loading="lazy">
+                    <span class="rank-badge">170</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0917.html">血河2024</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 动作/科幻/惊悚</p>
+                    <p class="movie-line">2024年,一条因生化污染而发出红光的河流横贯大陆,一名退役女兵必须逆流而上,拯救被绑架的女儿。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="冰清欲洁" data-region="西班牙" data-type="电影" data-year="2025" data-genre="惊悚/情色" data-tags="修道院 水源污染 禁忌 悬疑 女同">
+                <a class="poster-link" href="./movie-0940.html" aria-label="冰清欲洁">
+                    <img src="./40.jpg" alt="冰清欲洁" loading="lazy">
+                    <span class="rank-badge">171</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0940.html">冰清欲洁</a></h3>
+                    <p class="movie-meta">西班牙 · 电影 · 惊悚/情色</p>
+                    <p class="movie-line">修女发现修道院的圣水其实是被上游化学厂污染的毒水,而负责分发圣水的修女早已腐烂。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="美狄亚的奇迹" data-region="希腊" data-type="电影" data-year="2024" data-genre="奇幻剧情" data-tags="希腊神话 女性复仇 现代改编">
+                <a class="poster-link" href="./movie-0964.html" aria-label="美狄亚的奇迹">
+                    <img src="./64.jpg" alt="美狄亚的奇迹" loading="lazy">
+                    <span class="rank-badge">172</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0964.html">美狄亚的奇迹</a></h3>
+                    <p class="movie-meta">希腊 · 电影 · 奇幻剧情</p>
+                    <p class="movie-line">现代版美狄亚不是杀死亲子,而是利用基因编辑技术让背叛她的丈夫永远生不出继承人。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="厨子·戏子·痞子" data-region="中国" data-type="电影" data-year="2024" data-genre="悬疑/黑色幽默" data-tags="民国 密闭空间 身份互换 毒药">
+                <a class="poster-link" href="./movie-0997.html" aria-label="厨子·戏子·痞子">
+                    <img src="./97.jpg" alt="厨子·戏子·痞子" loading="lazy">
+                    <span class="rank-badge">173</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0997.html">厨子·戏子·痞子</a></h3>
+                    <p class="movie-meta">中国 · 电影 · 悬疑/黑色幽默</p>
+                    <p class="movie-line">民国大年夜,三个被锁在仓库里的陌生人发现:他们中只有一个人能活着拿到解药。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="生活伊始" data-region="日本" data-type="剧集" data-year="2025" data-genre="剧情/家庭/治愈" data-tags="重启人生 母女 日常 温情">
+                <a class="poster-link" href="./movie-1413.html" aria-label="生活伊始">
+                    <img src="./63.jpg" alt="生活伊始" loading="lazy">
+                    <span class="rank-badge">174</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1413.html">生活伊始</a></h3>
+                    <p class="movie-meta">日本 · 剧集 · 剧情/家庭/治愈</p>
+                    <p class="movie-line">一个厌倦了生活的女孩突然回到五岁那天,她决定重新把妈妈养成“快乐的自己”。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="马上天下" data-region="中国大陆" data-type="电视剧" data-year="2026" data-genre="古装、权谋、战争" data-tags="骑兵 篡位 少年将军">
+                <a class="poster-link" href="./movie-1594.html" aria-label="马上天下">
+                    <img src="./94.jpg" alt="马上天下" loading="lazy">
+                    <span class="rank-badge">175</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1594.html">马上天下</a></h3>
+                    <p class="movie-meta">中国大陆 · 电视剧 · 古装、权谋、战争</p>
+                    <p class="movie-line">他是草原上最卑微的马奴,却捡到了敌国太子遗落的兵书,三年后他成为了这片大陆最恐怖的名将。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="锦鸿啊 锦鸿啊" data-region="中国大陆" data-type="电影" data-year="2026" data-genre="剧情/家庭/方言" data-tags="闽南语 乡村教师 执念 时光倒流">
+                <a class="poster-link" href="./movie-1622.html" aria-label="锦鸿啊 锦鸿啊">
+                    <img src="./122.jpg" alt="锦鸿啊 锦鸿啊" loading="lazy">
+                    <span class="rank-badge">176</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1622.html">锦鸿啊 锦鸿啊</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 剧情/家庭/方言</p>
+                    <p class="movie-line">福建渔村,患有阿尔茨海默症的退休老师每天都会走出家门,喊一个五十年前溺亡学生的名字。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="新宿天鹅2" data-region="日本" data-type="电影" data-year="2024" data-genre="动作/犯罪/剧情" data-tags="新宿 歌舞伎町 星探 黑道 地盘之争">
+                <a class="poster-link" href="./movie-1661.html" aria-label="新宿天鹅2">
+                    <img src="./11.jpg" alt="新宿天鹅2" loading="lazy">
+                    <span class="rank-badge">177</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1661.html">新宿天鹅2</a></h3>
+                    <p class="movie-meta">日本 · 电影 · 动作/犯罪/剧情</p>
+                    <p class="movie-line">白鸟龙彦成为顶尖星探后,不得不面对来自韩国黑帮和内部叛徒的联合绞杀。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="黑道比酷" data-region="韩国" data-type="电影" data-year="2025" data-genre="动作/喜剧/犯罪" data-tags="黑帮 时尚 卧底 搞笑动作 釜山">
+                <a class="poster-link" href="./movie-1857.html" aria-label="黑道比酷">
+                    <img src="./57.jpg" alt="黑道比酷" loading="lazy">
+                    <span class="rank-badge">178</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1857.html">黑道比酷</a></h3>
+                    <p class="movie-meta">韩国 · 电影 · 动作/喜剧/犯罪</p>
+                    <p class="movie-line">一个时尚品味绝佳但武力值为零的黑帮二代,被迫接管帮派后决定用“时尚改造”统一釜山地下世界。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="高墙之内的理发室" data-region="中国大陆" data-type="剧集" data-year="2024" data-genre="剧情/犯罪" data-tags="监狱 理发师 救赎 人性">
+                <a class="poster-link" href="./movie-1988.html" aria-label="高墙之内的理发室">
+                    <img src="./38.jpg" alt="高墙之内的理发室" loading="lazy">
+                    <span class="rank-badge">179</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1988.html">高墙之内的理发室</a></h3>
+                    <p class="movie-meta">中国大陆 · 剧集 · 剧情/犯罪</p>
+                    <p class="movie-line">一名沉默的理发师在监狱里用剪刀和推子,剪出了囚犯们不能说出口的秘密。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="保持黑暗" data-region="英国" data-type="电影" data-year="2025" data-genre="心理惊悚" data-tags="密室 停电 疑邻">
+                <a class="poster-link" href="./movie-0033.html" aria-label="保持黑暗">
+                    <img src="./33.jpg" alt="保持黑暗" loading="lazy">
+                    <span class="rank-badge">180</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0033.html">保持黑暗</a></h3>
+                    <p class="movie-meta">英国 · 电影 · 心理惊悚</p>
+                    <p class="movie-line">伦敦大停电的夜晚,一个患有黑暗恐惧症的女人发现自己对面的窗口里,有人在拍摄她的公寓。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="江户盗贼团五叶" data-region="日本" data-type="动画剧集" data-year="2025" data-genre="剧情/历史/犯罪" data-tags="武士 侠盗 江户 悬疑 浪人">
+                <a class="poster-link" href="./movie-0110.html" aria-label="江户盗贼团五叶">
+                    <img src="./110.jpg" alt="江户盗贼团五叶" loading="lazy">
+                    <span class="rank-badge">181</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0110.html">江户盗贼团五叶</a></h3>
+                    <p class="movie-meta">日本 · 动画剧集 · 剧情/历史/犯罪</p>
+                    <p class="movie-line">浪人政之助被神秘盗贼团“五叶”绑架入伙,却发现每个成员都藏着不可告人的杀意。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="下一世情歌" data-region="中国台湾" data-type="电影" data-year="2025" data-genre="爱情/奇幻/音乐" data-tags="轮回 未竟心愿 钢琴 宿命">
+                <a class="poster-link" href="./movie-0145.html" aria-label="下一世情歌">
+                    <img src="./145.jpg" alt="下一世情歌" loading="lazy">
+                    <span class="rank-badge">182</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0145.html">下一世情歌</a></h3>
+                    <p class="movie-meta">中国台湾 · 电影 · 爱情/奇幻/音乐</p>
+                    <p class="movie-line">绝症歌手将自己的灵魂封入一首歌中,每次被播放,她都会在听众的梦境里重生一天。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="史酷比与美食家幽灵" data-region="美国" data-type="电影/动画" data-year="2025" data-genre="喜剧/动画/冒险" data-tags="史酷比 美食 幽灵 悬疑解谜 合家欢">
+                <a class="poster-link" href="./movie-0447.html" aria-label="史酷比与美食家幽灵">
+                    <img src="./147.jpg" alt="史酷比与美食家幽灵" loading="lazy">
+                    <span class="rank-badge">183</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0447.html">史酷比与美食家幽灵</a></h3>
+                    <p class="movie-meta">美国 · 电影/动画 · 喜剧/动画/冒险</p>
+                    <p class="movie-line">史酷比帮受邀参加顶级美食大赛,却发现厨房里游荡着一个专偷菜谱的法国幽灵。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="第一企鹅!" data-region="日本" data-type="剧集" data-year="2024" data-genre="剧情/喜剧/职场" data-tags="女性职场 水产行业 改革 热血">
+                <a class="poster-link" href="./movie-0612.html" aria-label="第一企鹅!">
+                    <img src="./12.jpg" alt="第一企鹅!" loading="lazy">
+                    <span class="rank-badge">184</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0612.html">第一企鹅!</a></h3>
+                    <p class="movie-meta">日本 · 剧集 · 剧情/喜剧/职场</p>
+                    <p class="movie-line">被总公司流放到海港小镇的废柴女会计,为了让濒临倒闭的渔村活下去,决定带领欧巴桑们进军偶像产业。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="虎父无犬女" data-region="中国大陆" data-type="电影" data-year="2025" data-genre="剧情,动作,家庭" data-tags="父女情 武术 代际冲突 成长">
+                <a class="poster-link" href="./movie-0692.html" aria-label="虎父无犬女">
+                    <img src="./92.jpg" alt="虎父无犬女" loading="lazy">
+                    <span class="rank-badge">185</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0692.html">虎父无犬女</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 剧情,动作,家庭</p>
+                    <p class="movie-line">退休拳王的女儿为救父亲公司,隐瞒身份参加地下拳赛,却遇上当年击败父亲的仇人之子。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="就系广告咁简单" data-region="中国香港" data-type="剧集" data-year="2024" data-genre="喜剧,职场" data-tags="广告业 粤语 小人物">
+                <a class="poster-link" href="./movie-0804.html" aria-label="就系广告咁简单">
+                    <img src="./54.jpg" alt="就系广告咁简单" loading="lazy">
+                    <span class="rank-badge">186</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0804.html">就系广告咁简单</a></h3>
+                    <p class="movie-meta">中国香港 · 剧集 · 喜剧,职场</p>
+                    <p class="movie-line">香港铜锣湾一间濒临倒闭的小广告公司,用最穷的预算,拍出了最疯的广告,也改变了一群废柴的人生。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="婚姻料理" data-region="韩国" data-type="电影" data-year="2025" data-genre="剧情悬疑" data-tags="美食 婚姻危机 复仇 慢节奏惊悚 食色性也 米其林 出轨疑云 黑暗料理 心理战 女性视角">
+                <a class="poster-link" href="./movie-0923.html" aria-label="婚姻料理">
+                    <img src="./23.jpg" alt="婚姻料理" loading="lazy">
+                    <span class="rank-badge">187</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0923.html">婚姻料理</a></h3>
+                    <p class="movie-meta">韩国 · 电影 · 剧情悬疑</p>
+                    <p class="movie-line">妻子是米其林三星主厨,丈夫每周三晚都会失踪。她于是为他准备了一道名为“真相”的特别料理。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="电脑奇侠重启" data-region="日本" data-type="电影" data-year="2024" data-genre="动作/科幻/特摄" data-tags="重启 经典改造人 黑暗英雄 人工智能 伦理">
+                <a class="poster-link" href="./movie-0958.html" aria-label="电脑奇侠重启">
+                    <img src="./58.jpg" alt="电脑奇侠重启" loading="lazy">
+                    <span class="rank-badge">188</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0958.html">电脑奇侠重启</a></h3>
+                    <p class="movie-meta">日本 · 电影 · 动作/科幻/特摄</p>
+                    <p class="movie-line">为了对抗失控AI,科学家复活了30年前的改造人原型,却发现他比AI更难以控制。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="七宗罪" data-region="美国" data-type="剧集" data-year="2025" data-genre="犯罪,悬疑,惊悚" data-tags="宗教连环杀人 警探双雄 暗黑">
+                <a class="poster-link" href="./movie-0983.html" aria-label="七宗罪">
+                    <img src="./83.jpg" alt="七宗罪" loading="lazy">
+                    <span class="rank-badge">189</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0983.html">七宗罪</a></h3>
+                    <p class="movie-meta">美国 · 剧集 · 犯罪,悬疑,惊悚</p>
+                    <p class="movie-line">退休警探与年轻搭档追查模仿“七宗罪”杀人的连环杀手,每集一罪。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="血腥之地" data-region="澳大利亚" data-type="电影" data-year="2024" data-genre="恐怖/西部/犯罪" data-tags="内陆 家族仇杀 血腥 暴力">
+                <a class="poster-link" href="./movie-1171.html" aria-label="血腥之地">
+                    <img src="./121.jpg" alt="血腥之地" loading="lazy">
+                    <span class="rank-badge">190</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1171.html">血腥之地</a></h3>
+                    <p class="movie-meta">澳大利亚 · 电影 · 恐怖/西部/犯罪</p>
+                    <p class="movie-line">澳大利亚荒原上,两个世仇家族的血战,因为挖出了一具不属于任何一方的尸体而暂停。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="收破烂者的女儿" data-region="印度" data-type="电影" data-year="2026" data-genre="剧情、社会、励志" data-tags="拾荒者 天才少女 教育平权 真实改编">
+                <a class="poster-link" href="./movie-1272.html" aria-label="收破烂者的女儿">
+                    <img src="./72.jpg" alt="收破烂者的女儿" loading="lazy">
+                    <span class="rank-badge">191</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1272.html">收破烂者的女儿</a></h3>
+                    <p class="movie-meta">印度 · 电影 · 剧情、社会、励志</p>
+                    <p class="movie-line">靠捡垃圾养活全家的女孩,用废品造出了一台能净化恒河的机器。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="黑水吸血鬼" data-region="美国" data-type="电影" data-year="2024" data-genre="恐怖/惊悚" data-tags="伪纪录片 吸血鬼 沼泽 生存">
+                <a class="poster-link" href="./movie-1530.html" aria-label="黑水吸血鬼">
+                    <img src="./30.jpg" alt="黑水吸血鬼" loading="lazy">
+                    <span class="rank-badge">192</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1530.html">黑水吸血鬼</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 恐怖/惊悚</p>
+                    <p class="movie-line">一支纪录片摄制组深入路易斯安那沼泽,发现水下的古老吸血鬼正在苏醒。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="致敬英雄" data-region="中国大陆" data-type="电影" data-year="2025" data-genre="剧情,灾难,传记" data-tags="消防 真实事件改编 催泪 群像 主旋律">
+                <a class="poster-link" href="./movie-1562.html" aria-label="致敬英雄">
+                    <img src="./62.jpg" alt="致敬英雄" loading="lazy">
+                    <span class="rank-badge">193</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1562.html">致敬英雄</a></h3>
+                    <p class="movie-meta">中国大陆 · 电影 · 剧情,灾难,传记</p>
+                    <p class="movie-line">当山火即将吞噬化工厂,一支平均年龄22岁的消防突击队,用身体筑起了最后一道“防火墙”。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="荒漠怪侠赤手闯天涯" data-region="美国" data-type="电影" data-year="2025" data-genre="动作,冒险,惊悚" data-tags="反英雄 肉搏战 废土美学 救赎 独行侠">
+                <a class="poster-link" href="./movie-1741.html" aria-label="荒漠怪侠赤手闯天涯">
+                    <img src="./91.jpg" alt="荒漠怪侠赤手闯天涯" loading="lazy">
+                    <span class="rank-badge">194</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1741.html">荒漠怪侠赤手闯天涯</a></h3>
+                    <p class="movie-meta">美国 · 电影 · 动作,冒险,惊悚</p>
+                    <p class="movie-line">在枪支泛滥的废土世界,一名失忆的格斗高手只用拳头撕开军阀统治,只为找回自己的名字。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="黑色博物馆" data-region="欧洲" data-type="剧集" data-year="2027" data-genre="悬疑,恐怖,惊悚" data-tags="博物馆 诅咒藏品 单元剧 暗黑童话">
+                <a class="poster-link" href="./movie-1767.html" aria-label="黑色博物馆">
+                    <img src="./117.jpg" alt="黑色博物馆" loading="lazy">
+                    <span class="rank-badge">195</span>
+                    <span class="year-badge">2027</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1767.html">黑色博物馆</a></h3>
+                    <p class="movie-meta">欧洲 · 剧集 · 悬疑,恐怖,惊悚</p>
+                    <p class="movie-line">每件藏品都杀过人,而馆长正在收集第 1000 件:一个自愿走进来的活人。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="远征别墅" data-region="法国" data-type="电影" data-year="2025" data-genre="剧情,悬疑,文艺" data-tags="家族秘密 豪宅 心理创伤 慢节奏 欧式美学">
+                <a class="poster-link" href="./movie-1790.html" aria-label="远征别墅">
+                    <img src="./140.jpg" alt="远征别墅" loading="lazy">
+                    <span class="rank-badge">196</span>
+                    <span class="year-badge">2025</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1790.html">远征别墅</a></h3>
+                    <p class="movie-meta">法国 · 电影 · 剧情,悬疑,文艺</p>
+                    <p class="movie-line">为了继承遗产,七个疏远的兄弟姐妹必须在一栋闹鬼的别墅里共处七天,第一个逃跑的人自动放弃。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="令人抓狂的旗安庄" data-region="韩国" data-type="电视剧" data-year="2024" data-genre="喜剧,悬疑,奇幻" data-tags="凶宅 租客 日常灵异 反转">
+                <a class="poster-link" href="./movie-1920.html" aria-label="令人抓狂的旗安庄">
+                    <img src="./120.jpg" alt="令人抓狂的旗安庄" loading="lazy">
+                    <span class="rank-badge">197</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1920.html">令人抓狂的旗安庄</a></h3>
+                    <p class="movie-meta">韩国 · 电视剧 · 喜剧,悬疑,奇幻</p>
+                    <p class="movie-line">一栋价格极低的凶宅公寓,住进来的租客都变得疯狂,但他们才是真正的疯子。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="大叔与少年" data-region="中国大陆" data-type="剧集" data-year="2024" data-genre="剧情/家庭" data-tags="公路 治愈 非血缘 成长">
+                <a class="poster-link" href="./movie-1977.html" aria-label="大叔与少年">
+                    <img src="./27.jpg" alt="大叔与少年" loading="lazy">
+                    <span class="rank-badge">198</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-1977.html">大叔与少年</a></h3>
+                    <p class="movie-meta">中国大陆 · 剧集 · 剧情/家庭</p>
+                    <p class="movie-line">刚出狱的过气黑帮大叔,被迫护送自闭症少年横跨半个中国,去寻找少年口中的“外星人父亲”。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="我的恐怖前任" data-region="韩国" data-type="电影" data-year="2026" data-genre="喜剧/惊悚/爱情" data-tags="极端占有欲 前任联盟 首尔爱情故事 黑色幽默 反转">
+                <a class="poster-link" href="./movie-0091.html" aria-label="我的恐怖前任">
+                    <img src="./91.jpg" alt="我的恐怖前任" loading="lazy">
+                    <span class="rank-badge">199</span>
+                    <span class="year-badge">2026</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0091.html">我的恐怖前任</a></h3>
+                    <p class="movie-meta">韩国 · 电影 · 喜剧/惊悚/爱情</p>
+                    <p class="movie-line">一个普通上班族在交友软件上终于匹配到完美对象,却发现自己将面对一个由前任们组成的“复仇者联盟”。</p>
+                </div>
+            </article>
+            <article class="movie-card" data-title="乔西的虎与鱼" data-region="日本" data-type="动画电影" data-year="2024" data-genre="爱情/动画" data-tags="治愈 轮椅 青春 童话">
+                <a class="poster-link" href="./movie-0499.html" aria-label="乔西的虎与鱼">
+                    <img src="./49.jpg" alt="乔西的虎与鱼" loading="lazy">
+                    <span class="rank-badge">200</span>
+                    <span class="year-badge">2024</span>
+                    <span class="play-dot">▶</span>
+                </a>
+                <div class="movie-info">
+                    <h3><a href="./movie-0499.html">乔西的虎与鱼</a></h3>
+                    <p class="movie-meta">日本 · 动画电影 · 爱情/动画</p>
+                    <p class="movie-line">轮椅少女与自卑男大学生,一场关于“虎”与“鱼”的谎言与救赎。</p>
+                </div>
+            </article>
+            </div>
+        </section>
+        <section class="content-section soft-section">
+        <div class="section-head">
+            <div>
+                <h2>延伸推荐</h2>
+                <p>继续探索更多高关注内容</p>
+            </div>
+            <a class="section-more" href="./all.html">完整片库</a>
+        </div>
+            <div class="compact-grid">
+                <a class="compact-card" href="./movie-0774.html">
+                    <img src="./24.jpg" alt="情怨3" loading="lazy">
+                    <span>情怨3</span>
+                    <small>爱情/悬疑/狗血</small>
+                </a>
+                <a class="compact-card" href="./movie-0888.html">
+                    <img src="./138.jpg" alt="爱是生死相许" loading="lazy">
+                    <span>爱是生死相许</span>
+                    <small>爱情,剧情</small>
+                </a>
+                <a class="compact-card" href="./movie-0952.html">
+                    <img src="./52.jpg" alt="致命嫌疑" loading="lazy">
+                    <span>致命嫌疑</span>
+                    <small>动作/惊悚/间谍</small>
+                </a>
+                <a class="compact-card" href="./movie-1200.html">
+                    <img src="./150.jpg" alt="定军山" loading="lazy">
+                    <span>定军山</span>
+                    <small>古装/战争/动作</small>
+                </a>
+                <a class="compact-card" href="./movie-1391.html">
+                    <img src="./41.jpg" alt="世界大洪水" loading="lazy">
+                    <span>世界大洪水</span>
+                    <small>灾难,动作</small>
+                </a>
+                <a class="compact-card" href="./movie-1608.html">
+                    <img src="./108.jpg" alt="我们的虚实人生" loading="lazy">
+                    <span>我们的虚实人生</span>
+                    <small>剧情/爱情/悬疑</small>
+                </a>
+                <a class="compact-card" href="./movie-0299.html">
+                    <img src="./149.jpg" alt="弑乐园" loading="lazy">
+                    <span>弑乐园</span>
+                    <small>动作,科幻,惊悚</small>
+                </a>
+                <a class="compact-card" href="./movie-0776.html">
+                    <img src="./26.jpg" alt="白雪公主杀人事件" loading="lazy">
+                    <span>白雪公主杀人事件</span>
+                    <small>悬疑/犯罪/剧情</small>
+                </a>
+                <a class="compact-card" href="./movie-0880.html">
+                    <img src="./130.jpg" alt="武魂大陆" loading="lazy">
+                    <span>武魂大陆</span>
+                    <small>奇幻,冒险</small>
+                </a>
+                <a class="compact-card" href="./movie-0884.html">
+                    <img src="./134.jpg" alt="超感猎杀第一季" loading="lazy">
+                    <span>超感猎杀第一季</span>
+                    <small>科幻,剧情,悬疑</small>
+                </a>
+                <a class="compact-card" href="./movie-0933.html">
+                    <img src="./33.jpg" alt="鬼饭店" loading="lazy">
+                    <span>鬼饭店</span>
+                    <small>恐怖/悬疑</small>
+                </a>
+                <a class="compact-card" href="./movie-1110.html">
+                    <img src="./60.jpg" alt="鳄鱼邓迪在洛杉矶" loading="lazy">
+                    <span>鳄鱼邓迪在洛杉矶</span>
+                    <small>冒险喜剧</small>
+                </a>
+                <a class="compact-card" href="./movie-1251.html">
+                    <img src="./51.jpg" alt="最近的远方" loading="lazy">
+                    <span>最近的远方</span>
+                    <small>剧情</small>
+                </a>
+                <a class="compact-card" href="./movie-1492.html">
+                    <img src="./142.jpg" alt="恶搞之家第二十二季" loading="lazy">
+                    <span>恶搞之家第二十二季</span>
+                    <small>喜剧,动画</small>
+                </a>
+                <a class="compact-card" href="./movie-1518.html">
+                    <img src="./18.jpg" alt="布林和比利" loading="lazy">
+                    <span>布林和比利</span>
+                    <small>黑色喜剧</small>
+                </a>
+                <a class="compact-card" href="./movie-1697.html">
+                    <img src="./47.jpg" alt="继承人" loading="lazy">
+                    <span>继承人</span>
+                    <small>剧情,悬疑,家庭</small>
+                </a>
+                <a class="compact-card" href="./movie-0034.html">
+                    <img src="./34.jpg" alt="兴风作浪2" loading="lazy">
+                    <span>兴风作浪2</span>
+                    <small>喜剧,冒险,动作</small>
+                </a>
+                <a class="compact-card" href="./movie-0089.html">
+                    <img src="./89.jpg" alt="我的失忆男友2003" loading="lazy">
+                    <span>我的失忆男友2003</span>
+                    <small>爱情/喜剧</small>
+                </a>
+                <a class="compact-card" href="./movie-0193.html">
+                    <img src="./43.jpg" alt="听海涌" loading="lazy">
+                    <span>听海涌</span>
+                    <small>悬疑,惊悚</small>
+                </a>
+                <a class="compact-card" href="./movie-0936.html">
+                    <img src="./36.jpg" alt="追风者" loading="lazy">
+                    <span>追风者</span>
+                    <small>冒险/家庭/剧情</small>
+                </a>
+                <a class="compact-card" href="./movie-1046.html">
+                    <img src="./146.jpg" alt="鞑靼武士" loading="lazy">
+                    <span>鞑靼武士</span>
+                    <small>动作/历史</small>
+                </a>
+                <a class="compact-card" href="./movie-1268.html">
+                    <img src="./68.jpg" alt="舒克贝塔·五角飞碟" loading="lazy">
+                    <span>舒克贝塔·五角飞碟</span>
+                    <small>冒险、科幻、喜剧</small>
+                </a>
+                <a class="compact-card" href="./movie-1851.html">
+                    <img src="./51.jpg" alt="全员加速中2025" loading="lazy">
+                    <span>全员加速中2025</span>
+                    <small>科幻,悬疑</small>
+                </a>
+                <a class="compact-card" href="./movie-1908.html">
+                    <img src="./108.jpg" alt="七片海下:贞操篇" loading="lazy">
+                    <span>七片海下:贞操篇</span>
+                    <small>科幻,伦理,惊悚</small>
+                </a>
+                <a class="compact-card" href="./movie-1990.html">
+                    <img src="./40.jpg" alt="亲爱的患者:羁绊的病历簿" loading="lazy">
+                    <span>亲爱的患者:羁绊的病历簿</span>
+                    <small>医疗,剧情</small>
+                </a>
+                <a class="compact-card" href="./movie-0094.html">
+                    <img src="./94.jpg" alt="绝妙心灵第二季" loading="lazy">
+                    <span>绝妙心灵第二季</span>
+                    <small>剧情科幻</small>
+                </a>
+                <a class="compact-card" href="./movie-0304.html">
+                    <img src="./4.jpg" alt="妈妈不要哭" loading="lazy">
+                    <span>妈妈不要哭</span>
+                    <small>家庭/剧情</small>
+                </a>
+                <a class="compact-card" href="./movie-0518.html">
+                    <img src="./68.jpg" alt="天罗地网" loading="lazy">
+                    <span>天罗地网</span>
+                    <small>刑侦/反诈</small>
+                </a>
+                <a class="compact-card" href="./movie-0752.html">
+                    <img src="./2.jpg" alt="墨菲的战争" loading="lazy">
+                    <span>墨菲的战争</span>
+                    <small>战争/剧情/心理</small>
+                </a>
+                <a class="compact-card" href="./movie-0816.html">
+                    <img src="./66.jpg" alt="奎师那与伊人" loading="lazy">
+                    <span>奎师那与伊人</span>
+                    <small>爱情/历史/歌舞</small>
+                </a>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="brand-mark">影</span>
+                <strong>高清剧集大全</strong>
+                <p>国产电影大全视频免费在线观看站点，提供高清大片合集与内容推荐，支持免费在线点播与分类浏览功能。</p>
+            </div>
+            <div class="footer-links">
+                <a href="./index.html">首页</a>
+                <a href="./all.html">全部影片</a>
+                <a href="./categories.html">分类</a>
+                <a href="./ranking.html">排行榜</a>
+            </div>
+            <div class="footer-links footer-categories">
+                <a href="./domestic-selection.html">国产精选</a>
+                <a href="./high-score-films.html">高分电影</a>
+                <a href="./drama-series.html">热播剧集</a>
+                <a href="./comedy-world.html">喜剧专区</a>
+                <a href="./action-adventure.html">动作冒险</a>
+                <a href="./romance-story.html">爱情故事</a>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 高清剧集大全</div>
+    </footer>
+    <script src="./assets/js/main.js"></script>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?95df08bc498ee0333203841fd6fee1eb";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
